@@ -10,7 +10,7 @@
 <meta name="description" content="通过系统提示词、停止词和参数调优，优化本地LLM部署">
 <meta name="author" content="Local AI Lab">
 <link rel="canonical" href="https://tiandaochouqin2026.github.io/posts/14-ollama-custom-modelfile/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.d0db8d96bfa56a1e855ff06ac01a00aea2ca7a2a9a175fa9fbbbdaf6670c71a0.css" integrity="sha256-0NuNlr&#43;lah6FX/BqwBoArqLKeiqaF1&#43;p&#43;7va9mcMcaA=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://tiandaochouqin2026.github.io/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://tiandaochouqin2026.github.io/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://tiandaochouqin2026.github.io/favicon-32x32.png">
@@ -218,7 +218,7 @@
     </div>
     <div class="post-meta">
 
-<span title='2026-11-20 03:58:24 +0800 CST'>November 20, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span>&nbsp;|&nbsp;<span>Translations:</span>
+<span title='2026-11-20T03:58:24+08:00'>November 20, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span>&nbsp;|&nbsp;<span>Translations:</span>
     <ul class="i18n_list">
         <li>
             <a href="https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/">En</a>
@@ -280,6 +280,10 @@
       <li><a href="https://tiandaochouqin2026.github.io/tags/windows/">Windows</a></li>
     </ul>
 <nav class="paginav">
+  <a class="prev" href="https://tiandaochouqin2026.github.io/posts/16-ollama-home-ai-server/">
+    <span class="title">« </span>
+    <span>把 Ollama 做成全家共用的 AI 服务：局域网、手机、平板都能连</span>
+  </a>
   <a class="next" href="https://tiandaochouqin2026.github.io/posts/13-openwebui-vs-openclaw/">
     <span class="title"> »</span>
     <span>Open WebUI vs OpenClaw：本地模型的两种打开方式</span>
@@ -318,22 +322,34 @@
             menu.scrollLeft = parseInt(scrollPosition, 10);
         }
         
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -345,14 +361,20 @@
 </script>
 <script>
     var toplink = document.getElementById("top-link");
-    window.onscroll = function () {
-        const scrollThreshold = window.innerHeight;
-        if (document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold) {
-            toplink.classList.remove("hidden");
-        } else {
-            toplink.classList.add("hidden");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>

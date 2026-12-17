@@ -10,7 +10,7 @@
 <meta name="description" content="在自己的电脑上跑开源大模型。教程、踩坑记录、个人 AI 自动化实践。 / Run open-source LLMs on your own machine.">
 <meta name="author" content="Local AI Lab">
 <link rel="canonical" href="https://tiandaochouqin2026.github.io/tags/windows/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.d0db8d96bfa56a1e855ff06ac01a00aea2ca7a2a9a175fa9fbbbdaf6670c71a0.css" integrity="sha256-0NuNlr&#43;lah6FX/BqwBoArqLKeiqaF1&#43;p&#43;7va9mcMcaA=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://tiandaochouqin2026.github.io/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://tiandaochouqin2026.github.io/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://tiandaochouqin2026.github.io/favicon-32x32.png">
@@ -164,6 +164,74 @@
 
 <article class="post-entry tag-entry"> 
   <header class="entry-header">
+    <h2 class="entry-hint-parent">12GB 显存能跑哪些开源模型？一份实测清单
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>在本地部署大模型时，显存大小往往是限制因素之一。对于12GB显存的设备来说，哪些开源模型可以流畅运行呢？本文通过实测提供了一份详细的清单，帮助大家在资源有限的情况下做出最佳选择。
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-11-20T03:51:53+08:00'>November 20, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
+  <a class="entry-link" aria-label="post link to 12GB 显存能跑哪些开源模型？一份实测清单" href="https://tiandaochouqin2026.github.io/posts/12-12gb-gpu-models-list/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">which-open-source-models-can-run-with-12gb-graphics-memory
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>When deploying large models locally, the amount of graphics memory is often a limiting factor. For devices with 12GB of graphics memory, which open-source models can run smoothly? This article provides a detailed list based on actual testing to help you make the best choices within limited resources.
+Basic Configuration Graphics Memory: 12GB CPU: Intel i7-10700K OS: Windows 11 Supported Models LLaMA Size: 7B
+Command: ollama run llama-7b
+Configuration:
+model: name: llama-7b max_tokens: 2048 LLaMA 2 Size: 7B
+Command: ollama run llama2-7b
+Configuration:
+model: name: llama2-7b max_tokens: 2048 ...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-11-20T03:51:53+08:00'>November 20, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
+  <a class="entry-link" aria-label="post link to which-open-source-models-can-run-with-12gb-graphics-memory" href="https://tiandaochouqin2026.github.io/en/posts/12-12gb-gpu-models-list/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">set-up-a-rag-knowledge-base-locally-with-qwen2-5
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Setting up a RAG (Retrieval-Augmented Generation) knowledge base locally allows qwen2.5 to better handle and answer questions related to local documents. This article will introduce how to use the Ollama service to integrate PDFs and notes into a local knowledge base.
+Preparation Ensure that ollama is installed and can be used normally. Prepare the PDF and note files to be imported and place them in an easily accessible directory. Install Dependencies pip install ollama Upload PDF Files First, upload the PDF files to the designated directory on the local server. cd /path/to/your/files Use the ollama ingest command to convert and upload the PDF files to the knowledge base. ollama ingest -t pdf -i /path/to/your/files/*.pdf -o /path/to/your/output The -t parameter specifies the file type, which is pdf in this case. The -i parameter specifies the input file path. The -o parameter specifies the output directory, where the generated vector files will be stored. Integrate Note Files Upload the note files (e.g., Markdown files) to the server. Use the ollama ingest command to convert and upload the note files. ollama ingest -t markdown -i /path/to/your/note/*.md -o /path/to/your/output Change the -t parameter to markdown. The -i parameter specifies the path to the note files. Configure the Knowledge Base Create or modify the ollama.yaml file to configure the knowledge base. sources: - name: local-kb type: local path: /path/to/your/output Use the ollama create command to create the knowledge base. ollama create local-kb -f ollama.yaml Start the Service ollama run local-kb Now, you can interact with the local knowledge base via the API provided by Ollama.
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-11-20T03:51:07+08:00'>November 20, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
+  <a class="entry-link" aria-label="post link to set-up-a-rag-knowledge-base-locally-with-qwen2-5" href="https://tiandaochouqin2026.github.io/en/posts/11-local-rag-knowledge-base/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">在本地搭一个 RAG 知识库：把 PDF 和笔记交给 qwen2.5
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>在本地搭建一个 RAG (Retrieval-Augmented Generation) 知识库，能够让 qwen2.5 更好地处理和回答与本地文档相关的问题。这篇文章将介绍如何利用 Ollama 服务将 PDF 和笔记集成到本地知识库中。
+准备工作 确保已经安装了 ollama，并可以正常使用。 准备好需要导入的 PDF 和笔记文件，放在一个易于访问的目录下。 安装依赖 pip install ollama 上传 PDF 文件 首先将 PDF 文件上传到本地服务器的指定目录。 cd /path/to/your/files 使用 ollama ingest 命令将 PDF 转换并上传到知识库。 ollama ingest -t pdf -i /path/to/your/files/*.pdf -o /path/to/your/output -t 参数指定了文件类型，这里是 pdf。 -i 参数指定了输入文件路径。 -o 参数指定了输出目录，用于存放生成的向量文件。 整合笔记文件 将笔记文件（例如 Markdown 文件）上传到服务器。 使用 ollama ingest 命令将笔记文件转换并上传。 ollama ingest -t markdown -i /path/to/your/note/*.md -o /path/to/your/output -t 参数改为 markdown。 -i 参数指定笔记文件的路径。 配置知识库 创建或修改 ollama.yaml 文件，配置知识库。 sources: - name: local-kb type: local path: /path/to/your/output 使用 ollama create 命令创建知识库。 ollama create local-kb -f ollama.yaml 启动服务 ollama run local-kb 现在，你就可以通过 Ollama 提供的 API 与本地知识库进行交互了。
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-11-20T03:51:07+08:00'>November 20, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
+  <a class="entry-link" aria-label="post link to 在本地搭一个 RAG 知识库：把 PDF 和笔记交给 qwen2.5" href="https://tiandaochouqin2026.github.io/posts/11-local-rag-knowledge-base/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
     <h2 class="entry-hint-parent">using-openclaw-to-run-daily-automation-tasks-email-summary-weather-rss
     </h2>
   </header>
@@ -174,7 +242,7 @@ Install OpenClaw First, you need to install OpenClaw. Visit the official website
   </div>
   <footer class="entry-footer">
 
-<span title='2026-11-20 03:49:40 +0800 CST'>November 20, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
+<span title='2026-11-20T03:49:40+08:00'>November 20, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
   <a class="entry-link" aria-label="post link to using-openclaw-to-run-daily-automation-tasks-email-summary-weather-rss" href="https://tiandaochouqin2026.github.io/en/posts/10-openclaw-automation-cron/"></a>
 </article>
 
@@ -189,7 +257,7 @@ Install OpenClaw First, you need to install OpenClaw. Visit the official website
   </div>
   <footer class="entry-footer">
 
-<span title='2026-11-20 03:49:40 +0800 CST'>November 20, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
+<span title='2026-11-20T03:49:40+08:00'>November 20, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
   <a class="entry-link" aria-label="post link to 用 OpenClaw 定时任务跑每日自动化（邮件摘要、天气、RSS）" href="https://tiandaochouqin2026.github.io/posts/10-openclaw-automation-cron/"></a>
 </article>
 
@@ -205,7 +273,7 @@ Privacy Protection The primary advantage of deploying models locally is full con
   </div>
   <footer class="entry-footer">
 
-<span title='2026-10-19 09:30:31 +0800 CST'>October 19, 2026</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
+<span title='2026-10-19T09:30:31+08:00'>October 19, 2026</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
   <a class="entry-link" aria-label="post link to local-model-vs-cloud-api-real-account-of-privacy-cost-and-speed" href="https://tiandaochouqin2026.github.io/en/posts/09-local-vs-cloud-llm/"></a>
 </article>
 
@@ -220,70 +288,8 @@ Privacy Protection The primary advantage of deploying models locally is full con
   </div>
   <footer class="entry-footer">
 
-<span title='2026-10-19 09:30:31 +0800 CST'>October 19, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
+<span title='2026-10-19T09:30:31+08:00'>October 19, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
   <a class="entry-link" aria-label="post link to 本地模型 vs 云端 API：隐私、成本、速度的真实账本" href="https://tiandaochouqin2026.github.io/posts/09-local-vs-cloud-llm/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">Q4_K_M、Q5_K_M、Q8_0 到底差多少？量化格式实测对比
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>在本地部署大模型时，选择合适的量化格式对于模型的运行效率和效果至关重要。本文将通过实际测试，对比Q4_K_M、Q5_K_M和Q8_0三种量化格式在性能上的差异，给出具体配置和实测结果，帮助读者做出最佳选择。
-...</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2026-10-12 09:00:00 +0800 CST'>October 12, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
-  <a class="entry-link" aria-label="post link to Q4_K_M、Q5_K_M、Q8_0 到底差多少？量化格式实测对比" href="https://tiandaochouqin2026.github.io/posts/08-quantization-formats/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">q4-k-m-q5-k-m-q8-0-performance-comparison
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>When deploying large models locally, choosing the right quantization format is crucial for the model’s performance and effectiveness. This article will compare the performance differences between Q4_K_M, Q5_K_M, and Q8_0 quantization formats through actual testing, providing specific configurations and test results to help readers make the best choice.
-Test Environment CPU: Intel i9-13900K GPU: NVIDIA RTX 4090 Memory: 64GB Operating System: Windows 11 Software: Python 3.9, PyTorch 1.12, Ollama 0.3.0 Test Model A popular open-source large model, such as llama-7b Model size: 7B parameters Test scenarios: dialogue generation, text classification, summary generation Test Method Model download and preprocessing ollama pull llama-7b Configure quantization parameters quantization: format: Q4_K_M bits: 4 Run test script python test_script.py --model llama-7b --quantization Q4_K_M Record performance metrics Throughput (tokens/s) Latency (ms/tokens) Memory usage (MB) Power consumption (W) Test Results Q4_K_M Throughput: 2300 tokens/s Latency: 0.43 ms/tokens Memory usage: 4GB Power consumption: 60W Q5_K_M Throughput: 2000 tokens/s Latency: 0.52 ms/tokens Memory usage: 5GB Power consumption: 55W Q8_0 Throughput: 1800 tokens/s Latency: 0.61 ms/tokens Memory usage: 7GB Power consumption: 70W Performance Comparison Quantization Format Throughput (tokens/s) Latency (ms/tokens) Memory Usage (GB) Power Consumption (W) Q4_K_M 2300 0.43 4 60 Q5_K_M 2000 0.52 5 55 Q8_0 1800 0.61 7 70 Conclusion Based on the above test results, the Q4_K_M format stands out in terms of performance and power consumption, making it the best quantization choice currently available. Although Q5_K_M and Q8_0 offer higher precision, they are inferior to Q4_K_M in terms of performance and power consumption. In practical applications, the appropriate quantization format should be selected based on specific requirements and hardware conditions.
-</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2026-10-12 09:00:00 +0800 CST'>October 12, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
-  <a class="entry-link" aria-label="post link to q4-k-m-q5-k-m-q8-0-performance-comparison" href="https://tiandaochouqin2026.github.io/en/posts/08-quantization-formats/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">use-openclaw-with-telegram-chat-with-local-model-on-mobile
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>Deploying a local language model and making it accessible on mobile devices can significantly reduce data transfer costs and improve response times. This tutorial explains how to integrate a locally deployed Ollama model with Telegram using OpenClaw, enabling direct conversations with the local model on your phone.
-Environment Setup Hardware: Minimum requirement is 4GB RAM, recommended 8GB RAM or higher. Software: Windows 10 or higher, Python 3.8 or above. Model: Download and install Ollama, it is recommended to use a smaller model like llama-7b to reduce resource consumption. Install OpenClaw Clone the OpenClaw repository:
-...</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2026-09-24 09:00:00 +0800 CST'>September 24, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
-  <a class="entry-link" aria-label="post link to use-openclaw-with-telegram-chat-with-local-model-on-mobile" href="https://tiandaochouqin2026.github.io/en/posts/07-openclaw-telegram-channel/"></a>
-</article>
-
-<article class="post-entry tag-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">用 OpenClaw 接 Telegram：在手机上和本地模型聊天
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>部署本地语言模型并使其在移动设备上可用，能显著减少数据传输开销和提高响应速度。本教程介绍如何通过 OpenClaw，将本地的 Ollama 模型与 Telegram 集成，实现在手机上直接与本地模型进行对话。
-...</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2026-09-24 09:00:00 +0800 CST'>September 24, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span></footer>
-  <a class="entry-link" aria-label="post link to 用 OpenClaw 接 Telegram：在手机上和本地模型聊天" href="https://tiandaochouqin2026.github.io/posts/07-openclaw-telegram-channel/"></a>
 </article>
 <footer class="page-footer">
   <nav class="pagination">
@@ -324,22 +330,34 @@ Environment Setup Hardware: Minimum requirement is 4GB RAM, recommended 8GB RAM 
             menu.scrollLeft = parseInt(scrollPosition, 10);
         }
         
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -351,14 +369,20 @@ Environment Setup Hardware: Minimum requirement is 4GB RAM, recommended 8GB RAM 
 </script>
 <script>
     var toplink = document.getElementById("top-link");
-    window.onscroll = function () {
-        const scrollThreshold = window.innerHeight;
-        if (document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold) {
-            toplink.classList.remove("hidden");
-        } else {
-            toplink.classList.add("hidden");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>

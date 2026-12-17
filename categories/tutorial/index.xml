@@ -6,8 +6,50 @@
     <description>Recent content in Tutorial on 本地 AI 实验室</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 20 Nov 2026 03:58:24 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:58:26 +0800</lastBuildDate>
     <atom:link href="https://tiandaochouqin2026.github.io/categories/tutorial/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>KV Cache Quantization: Longer Context on 12GB of VRAM</title>
+      <link>https://tiandaochouqin2026.github.io/en/posts/18-kv-cache-quantization-12gb/</link>
+      <pubDate>Thu, 17 Dec 2026 10:58:26 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/en/posts/18-kv-cache-quantization-12gb/</guid>
+      <description>Why the KV cache eats VRAM, how q8_0/q4_0 KV quantization works in Ollama, and the trade-offs on a 12GB GPU.</description>
+    </item>
+    <item>
+      <title>KV Cache 量化：用 12GB 显存撑起更长的上下文</title>
+      <link>https://tiandaochouqin2026.github.io/posts/18-kv-cache-quantization-12gb/</link>
+      <pubDate>Thu, 17 Dec 2026 10:57:12 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/posts/18-kv-cache-quantization-12gb/</guid>
+      <description>讲清楚 KV Cache 为什么吃显存、q8_0/q4_0 量化怎么开，以及 12GB 显卡上的取舍。</description>
+    </item>
+    <item>
+      <title>use-vs-code-continue-with-local-models-offline-code-writing</title>
+      <link>https://tiandaochouqin2026.github.io/en/posts/17-vscode-continue-local-copilot/</link>
+      <pubDate>Mon, 23 Nov 2026 09:43:14 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/en/posts/17-vscode-continue-local-copilot/</guid>
+      <description>how to deploy large models locally and use the VS Code plugin Continue for code editing, enabling efficient coding without an internet connection.</description>
+    </item>
+    <item>
+      <title>用 VS Code &#43; Continue 接本地模型：不联网也能写代码</title>
+      <link>https://tiandaochouqin2026.github.io/posts/17-vscode-continue-local-copilot/</link>
+      <pubDate>Mon, 23 Nov 2026 09:43:14 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/posts/17-vscode-continue-local-copilot/</guid>
+      <description>如何在本地部署大模型，并通过VS Code插件Continue进行代码编辑，实现在没有网络的情况下也能高效编程。</description>
+    </item>
+    <item>
+      <title>deploy-ollama-as-family-shared-ai-service</title>
+      <link>https://tiandaochouqin2026.github.io/en/posts/16-ollama-home-ai-server/</link>
+      <pubDate>Mon, 23 Nov 2026 09:35:31 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/en/posts/16-ollama-home-ai-server/</guid>
+      <description>deploy ollama server to enable family-wide sharing of ai services, accessible via local network.</description>
+    </item>
+    <item>
+      <title>把 Ollama 做成全家共用的 AI 服务：局域网、手机、平板都能连</title>
+      <link>https://tiandaochouqin2026.github.io/posts/16-ollama-home-ai-server/</link>
+      <pubDate>Mon, 23 Nov 2026 09:35:31 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/posts/16-ollama-home-ai-server/</guid>
+      <description>部署 Ollama 服务器，实现全家共享AI服务，支持局域网访问。</description>
+    </item>
     <item>
       <title>write-your-own-modelfile-system-prompt-stopwords-parameter-tuning</title>
       <link>https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/</link>
@@ -149,6 +191,48 @@
       <description>Based on real experience running a 14B model on a 4070 SUPER 12G, this post looks at how local AI hardware requirements will evolve over the next 1-2 years and what ordinary users should upgrade.</description>
     </item>
     <item>
+      <title>Windows Deployment of Ollama Troubleshooting: GitHub Download Failure, Local Network Access, OLLAMA_HOST</title>
+      <link>https://tiandaochouqin2026.github.io/en/posts/04-ollama-windows-pitfalls/</link>
+      <pubDate>Mon, 21 Sep 2026 13:00:00 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/en/posts/04-ollama-windows-pitfalls/</guid>
+      <description>Three real issues encountered when deploying Ollama on Windows: download failure due to domestic network, default listening only on loopback, and OLLAMA_HOST settings not being recognized after service restart.</description>
+    </item>
+    <item>
+      <title>Windows 部署 Ollama 踩坑记录：GitHub 下载失败、局域网访问、OLLAMA_HOST</title>
+      <link>https://tiandaochouqin2026.github.io/posts/04-ollama-windows-pitfalls/</link>
+      <pubDate>Mon, 21 Sep 2026 13:00:00 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/posts/04-ollama-windows-pitfalls/</guid>
+      <description>在 Windows 上部署 Ollama 遇到的三个真实坑：国内网络下载失败、默认只监听回环、OLLAMA_HOST 设置后服务不重启。</description>
+    </item>
+    <item>
+      <title>correct-way-to-auto-start-ollama-on-windows-without-black-window</title>
+      <link>https://tiandaochouqin2026.github.io/en/posts/05-ollama-windows-autostart/</link>
+      <pubDate>Mon, 21 Sep 2026 12:57:23 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/en/posts/05-ollama-windows-autostart/</guid>
+      <description>this-article-will-provide-a-detailed-guide-on-how-to-set-up-ollama-to-auto-start-on-windows-without-displaying-a-black-window-ideal-for-users-needing-ollama-to-run-continuously</description>
+    </item>
+    <item>
+      <title>Windows 开机自启 Ollama 的正确姿势（不弹黑窗口）</title>
+      <link>https://tiandaochouqin2026.github.io/posts/05-ollama-windows-autostart/</link>
+      <pubDate>Mon, 21 Sep 2026 12:57:23 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/posts/05-ollama-windows-autostart/</guid>
+      <description>本文将详细介绍如何在 Windows 系统下实现 Ollama 的开机自启动，并且不弹出黑窗口，适合需要长时间运行 Ollama 服务的用户。</description>
+    </item>
+    <item>
+      <title>12GB 显存跑 14B 模型：Q4 量化、上下文窗口、CPU/GPU 混合的实测</title>
+      <link>https://tiandaochouqin2026.github.io/posts/03-12gb-vram-14b-realworld/</link>
+      <pubDate>Mon, 21 Sep 2026 12:00:00 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/posts/03-12gb-vram-14b-realworld/</guid>
+      <description>Qwen2.5-14B 在 RTX 4070 SUPER 12G 上的显存分配实测：不同上下文长度下 GPU/CPU 比例和推理速度。</description>
+    </item>
+    <item>
+      <title>Running 14B Model with 12GB VRAM: Practical Measurements on Q4 Quantization, Context Window, and CPU/GPU Hybrid</title>
+      <link>https://tiandaochouqin2026.github.io/en/posts/03-12gb-vram-14b-realworld/</link>
+      <pubDate>Mon, 21 Sep 2026 12:00:00 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/en/posts/03-12gb-vram-14b-realworld/</guid>
+      <description>Real-world VRAM allocation measurements for Qwen2.5-14B on RTX 4070 SUPER 12G: GPU/CPU ratio and inference speed under different context lengths.</description>
+    </item>
+    <item>
       <title>Deploying OpenClaw in Practice: Setting Up a Personal AI Assistant with Local Large Models</title>
       <link>https://tiandaochouqin2026.github.io/en/posts/02-openclaw-local-ai-agent/</link>
       <pubDate>Mon, 21 Sep 2026 11:00:00 +0800</pubDate>
@@ -156,11 +240,25 @@
       <description>A complete deployment guide for OpenClaw 2026.9.5 on Windows, integrating with a local Ollama instance running Qwen2.5-14B, detailing the challenges encountered.</description>
     </item>
     <item>
+      <title>OpenClaw 部署实战：用本地大模型搭一个个人 AI 助手</title>
+      <link>https://tiandaochouqin2026.github.io/posts/02-openclaw-local-ai-agent/</link>
+      <pubDate>Mon, 21 Sep 2026 11:00:00 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/posts/02-openclaw-local-ai-agent/</guid>
+      <description>OpenClaw 2026.9.5 在 Windows 上的完整部署过程，对接本地 Ollama 的 Qwen2.5-14B，踩了哪些坑。</description>
+    </item>
+    <item>
       <title>Full Guide to Running Qwen2.5-14B on RTX 4070 SUPER 12G (Windows &#43; Ollama)</title>
       <link>https://tiandaochouqin2026.github.io/en/posts/01-qwen25-14b-on-4070s/</link>
       <pubDate>Mon, 21 Sep 2026 10:00:00 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/en/posts/01-qwen25-14b-on-4070s/</guid>
       <description>A comprehensive guide to deploying Qwen2.5-14B on Windows with a 4070 SUPER 12G: download, model pull, local network access, and performance testing.</description>
+    </item>
+    <item>
+      <title>RTX 4070 SUPER 12G 跑 Qwen2.5-14B 完整教程（Windows &#43; Ollama）</title>
+      <link>https://tiandaochouqin2026.github.io/posts/01-qwen25-14b-on-4070s/</link>
+      <pubDate>Mon, 21 Sep 2026 10:00:00 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/posts/01-qwen25-14b-on-4070s/</guid>
+      <description>用一张 4070 SUPER 12G 在 Windows 上部署 Qwen2.5-14B 的全过程：下载、模型拉取、局域网访问、实测速度。</description>
     </item>
   </channel>
 </rss>

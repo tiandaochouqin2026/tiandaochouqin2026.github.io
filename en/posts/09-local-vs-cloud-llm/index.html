@@ -6,11 +6,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
 <title>local-model-vs-cloud-api-real-account-of-privacy-cost-and-speed | Local AI Lab</title>
-<meta name="keywords" content="ollama, windows">
+<meta name="keywords" content="Ollama, Windows">
 <meta name="description" content="compare the differences between local models and cloud APIs in terms of privacy, cost, and speed, providing real data and operational guidelines.">
 <meta name="author" content="Local AI Lab">
-<link rel="canonical" href="https://tiandaochouqin2026.github.io/posts/09-local-vs-cloud-llm/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style">
+<link rel="canonical" href="https://tiandaochouqin2026.github.io/en/posts/09-local-vs-cloud-llm/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.d0db8d96bfa56a1e855ff06ac01a00aea2ca7a2a9a175fa9fbbbdaf6670c71a0.css" integrity="sha256-0NuNlr&#43;lah6FX/BqwBoArqLKeiqaF1&#43;p&#43;7va9mcMcaA=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://tiandaochouqin2026.github.io/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://tiandaochouqin2026.github.io/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://tiandaochouqin2026.github.io/favicon-32x32.png">
@@ -19,7 +19,7 @@
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
 <link rel="alternate" hreflang="zh-cn" href="https://tiandaochouqin2026.github.io/posts/09-local-vs-cloud-llm/">
-<link rel="alternate" hreflang="en" href="https://tiandaochouqin2026.github.io/posts/09-local-vs-cloud-llm/">
+<link rel="alternate" hreflang="en" href="https://tiandaochouqin2026.github.io/en/posts/09-local-vs-cloud-llm/">
 <noscript>
     <style>
         #theme-toggle,
@@ -65,7 +65,7 @@
         document.querySelector("html").dataset.theme = 'light';
     }
 
-</script><meta property="og:url" content="https://tiandaochouqin2026.github.io/posts/09-local-vs-cloud-llm/">
+</script><meta property="og:url" content="https://tiandaochouqin2026.github.io/en/posts/09-local-vs-cloud-llm/">
   <meta property="og:site_name" content="Local AI Lab">
   <meta property="og:title" content="local-model-vs-cloud-api-real-account-of-privacy-cost-and-speed">
   <meta property="og:description" content="compare the differences between local models and cloud APIs in terms of privacy, cost, and speed, providing real data and operational guidelines.">
@@ -91,13 +91,13 @@
       "@type": "ListItem",
       "position":  1 ,
       "name": "Posts",
-      "item": "https://tiandaochouqin2026.github.io/posts/"
+      "item": "https://tiandaochouqin2026.github.io/en/posts/"
     }, 
     {
       "@type": "ListItem",
       "position":  2 ,
       "name": "local-model-vs-cloud-api-real-account-of-privacy-cost-and-speed",
-      "item": "https://tiandaochouqin2026.github.io/posts/09-local-vs-cloud-llm/"
+      "item": "https://tiandaochouqin2026.github.io/en/posts/09-local-vs-cloud-llm/"
     }
   ]
 }
@@ -110,7 +110,7 @@
   "name": "local-model-vs-cloud-api-real-account-of-privacy-cost-and-speed",
   "description": "compare the differences between local models and cloud APIs in terms of privacy, cost, and speed, providing real data and operational guidelines.",
   "keywords": [
-    "ollama", "windows"
+    "Ollama", "Windows"
   ],
   "articleBody": "In the deployment of AI models, local models and cloud APIs are two common choices. This article will explore the differences between these two options in terms of data privacy protection, cost control, and response speed through real-world case studies, and provide guidance on how to make the best choice based on specific needs.\nPrivacy Protection The primary advantage of deploying models locally is full control over data and models. Users can deploy models on their own machines, ensuring that data does not leave the local environment, thus preventing data leakage. For example, when deploying a local model with Ollama, the following configuration can be set to ensure data security:\nollama run --local my-model Furthermore, by limiting network access, ensuring that only internal networks can access the local model, security can be further enhanced. For instance, configuring firewall rules to allow only internal company IP addresses to access the local model port.\nCost Analysis The cost structure of cloud APIs typically includes expenses for computing resources, storage, and bandwidth. In contrast, the costs of local deployment are mainly concentrated on hardware and software licensing fees, but significant bandwidth costs can be saved. For example, deploying a model on AWS Lambda incurs charges based on each invocation and computation time:\nComputation time: $0.00001667/100ms Bandwidth cost: $0.09/GB In local deployment, hardware costs include the purchase or rental fees for GPUs and servers. For instance, the cost of an NVIDIA A100 GPU is approximately $11,000, while the monthly electricity and maintenance costs may be around $100.\nResponse Speed Local deployment has a clear advantage in terms of response speed, as it reduces network latency and data transmission time. For latency-sensitive applications, such as real-time speech recognition, local deployment can significantly enhance user experience. For example, when deploying an Ollama model, local response time can be controlled at the millisecond level:\n# Test local response time curl -s -w \"%{time_total}\\n\" -o /dev/null http://localhost:8080 In contrast, the response time of cloud APIs may be affected by network conditions, especially in cases of bandwidth limitations or high network latency. Through benchmark testing, the actual response times of local and cloud APIs can be compared.\nConfiguration Examples Below is an example configuration for deploying a model locally using Ollama:\n# Example Ollama configuration file model: name: my-model path: /path/to/my-model local: true port: 8080 When deploying in the cloud, corresponding server ports and network rules need to be configured, such as creating a Lambda function on AWS with the following command:\naws lambda create-function --function-name MyModel --runtime python3.8 --handler mymodel.handler --role arn:aws:iam::123456789012:role/service-role/MyModelLambdaRole --zip-file fileb://package.zip Conclusion Local model deployment and cloud APIs each have their own advantages and disadvantages, and the choice depends on the specific application scenario and requirements. For applications requiring strict data protection and low latency, local deployment is a better choice. For cost-sensitive applications that do not care about data privacy, cloud APIs can be considered. Through the real-world examples and configuration examples provided in this article, we hope to help readers make informed decisions.\n",
   "wordCount" : "500",
@@ -123,7 +123,7 @@
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://tiandaochouqin2026.github.io/posts/09-local-vs-cloud-llm/"
+    "@id": "https://tiandaochouqin2026.github.io/en/posts/09-local-vs-cloud-llm/"
   },
   "publisher": {
     "@type": "Organization",
@@ -140,7 +140,7 @@
     <header class="header">
     <nav class="header-nav">
         <div class="logo">
-            <a href="https://tiandaochouqin2026.github.io/" accesskey="h" title="🏠 Local AI Lab (Alt + H)">🏠 Local AI Lab</a>
+            <a href="https://tiandaochouqin2026.github.io/en/" accesskey="h" title="🏠 Local AI Lab (Alt + H)">🏠 Local AI Lab</a>
             <div class="logo-switches">
                 <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
                     <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
@@ -199,12 +199,12 @@
 <article class="post-single">
   <header class="post-header">
     <nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
-            <a href="/">Home</a>
+            <a href="/en/">Home</a>
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
                 <polyline points="9 18 15 12 9 6"></polyline>
             </svg>
-            <a href="/posts/">Posts</a>
+            <a href="/en/posts/">Posts</a>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
         stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
         <polyline points="9 18 15 12 9 6"></polyline>
@@ -218,7 +218,7 @@
     </div>
     <div class="post-meta">
 
-<span title='2026-10-19 09:30:31 +0800 CST'>October 19, 2026</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span>&nbsp;|&nbsp;<span>Translations:</span>
+<span title='2026-10-19T09:30:31+08:00'>October 19, 2026</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span>&nbsp;|&nbsp;<span>Translations:</span>
     <ul class="i18n_list">
         <li>
             <a href="https://tiandaochouqin2026.github.io/posts/09-local-vs-cloud-llm/">Zh-Cn</a>
@@ -262,15 +262,15 @@
 
   <footer class="post-footer">
     <ul class="post-tags">
-      <li><a href="https://tiandaochouqin2026.github.io/tags/ollama/">Ollama</a></li>
-      <li><a href="https://tiandaochouqin2026.github.io/tags/windows/">Windows</a></li>
+      <li><a href="https://tiandaochouqin2026.github.io/en/tags/ollama/">Ollama</a></li>
+      <li><a href="https://tiandaochouqin2026.github.io/en/tags/windows/">Windows</a></li>
     </ul>
 <nav class="paginav">
-  <a class="prev" href="https://tiandaochouqin2026.github.io/posts/10-openclaw-automation-cron/">
+  <a class="prev" href="https://tiandaochouqin2026.github.io/en/posts/10-openclaw-automation-cron/">
     <span class="title">« Prev</span>
     <span>using-openclaw-to-run-daily-automation-tasks-email-summary-weather-rss</span>
   </a>
-  <a class="next" href="https://tiandaochouqin2026.github.io/posts/08-quantization-formats/">
+  <a class="next" href="https://tiandaochouqin2026.github.io/en/posts/08-quantization-formats/">
     <span class="title">Next »</span>
     <span>q4-k-m-q5-k-m-q8-0-performance-comparison</span>
   </a>
@@ -281,7 +281,7 @@
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://tiandaochouqin2026.github.io/">Local AI Lab</a></span> · 
+        <span>&copy; 2026 <a href="https://tiandaochouqin2026.github.io/en/">Local AI Lab</a></span> · 
 
     
     
@@ -308,22 +308,34 @@
             menu.scrollLeft = parseInt(scrollPosition, 10);
         }
         
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -335,14 +347,20 @@
 </script>
 <script>
     var toplink = document.getElementById("top-link");
-    window.onscroll = function () {
-        const scrollThreshold = window.innerHeight;
-        if (document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold) {
-            toplink.classList.remove("hidden");
-        } else {
-            toplink.classList.add("hidden");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>

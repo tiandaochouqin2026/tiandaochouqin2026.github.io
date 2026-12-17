@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tiandaochouqin2026.github.io/categories/</loc>
-    <lastmod>2026-11-23T09:43:14+08:00</lastmod>
+    <lastmod>2026-12-17T10:58:26+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
@@ -12,14 +12,17 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/categories/"
+                href="https://tiandaochouqin2026.github.io/en/categories/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/</loc>
-    <lastmod>2026-11-23T09:43:14+08:00</lastmod>
+    <lastmod>2026-12-17T10:58:26+08:00</lastmod>
+  </url><url>
+    <loc>https://tiandaochouqin2026.github.io/en/posts/18-kv-cache-quantization-12gb/</loc>
+    <lastmod>2026-12-17T10:58:26+08:00</lastmod>
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/ollama/</loc>
-    <lastmod>2026-11-23T09:43:14+08:00</lastmod>
+    <lastmod>2026-12-17T10:58:26+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
@@ -28,14 +31,14 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/ollama/"
+                href="https://tiandaochouqin2026.github.io/en/tags/ollama/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/</loc>
-    <lastmod>2026-11-23T09:43:14+08:00</lastmod>
+    <lastmod>2026-12-17T10:58:26+08:00</lastmod>
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/</loc>
-    <lastmod>2026-11-23T09:43:14+08:00</lastmod>
+    <lastmod>2026-12-17T10:58:26+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
@@ -44,11 +47,11 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/"
+                href="https://tiandaochouqin2026.github.io/en/tags/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/categories/tutorial/</loc>
-    <lastmod>2026-11-23T09:43:14+08:00</lastmod>
+    <lastmod>2026-12-17T10:58:26+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
@@ -57,7 +60,85 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/categories/tutorial/"
+                href="https://tiandaochouqin2026.github.io/en/categories/tutorial/"
+                />
+  </url><url>
+    <loc>https://tiandaochouqin2026.github.io/tags/vram/</loc>
+    <lastmod>2026-12-17T10:58:26+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://tiandaochouqin2026.github.io/tags/vram/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://tiandaochouqin2026.github.io/en/tags/vram/"
+                />
+  </url><url>
+    <loc>https://tiandaochouqin2026.github.io/</loc>
+    <lastmod>2026-12-17T10:58:26+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://tiandaochouqin2026.github.io/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://tiandaochouqin2026.github.io/en/"
+                />
+  </url><url>
+    <loc>https://tiandaochouqin2026.github.io/tags/%E9%87%8F%E5%8C%96/</loc>
+    <lastmod>2026-12-17T10:58:26+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://tiandaochouqin2026.github.io/tags/%E9%87%8F%E5%8C%96/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://tiandaochouqin2026.github.io/en/tags/%E9%87%8F%E5%8C%96/"
+                />
+  </url><url>
+    <loc>https://tiandaochouqin2026.github.io/tags/%E4%B8%8A%E4%B8%8B%E6%96%87/</loc>
+    <lastmod>2026-12-17T10:58:26+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://tiandaochouqin2026.github.io/tags/%E4%B8%8A%E4%B8%8B%E6%96%87/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://tiandaochouqin2026.github.io/en/tags/%E4%B8%8A%E4%B8%8B%E6%96%87/"
+                />
+  </url><url>
+    <loc>https://tiandaochouqin2026.github.io/posts/18-kv-cache-quantization-12gb/</loc>
+    <lastmod>2026-12-17T10:57:12+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://tiandaochouqin2026.github.io/posts/18-kv-cache-quantization-12gb/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://tiandaochouqin2026.github.io/en/posts/18-kv-cache-quantization-12gb/"
+                />
+  </url><url>
+    <loc>https://tiandaochouqin2026.github.io/posts/</loc>
+    <lastmod>2026-12-17T10:57:12+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://tiandaochouqin2026.github.io/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://tiandaochouqin2026.github.io/en/posts/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/17-vscode-continue-local-copilot/</loc>
@@ -73,33 +154,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/windows/"
-                />
-  </url><url>
-    <loc>https://tiandaochouqin2026.github.io/</loc>
-    <lastmod>2026-11-23T09:43:14+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://tiandaochouqin2026.github.io/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://tiandaochouqin2026.github.io/"
-                />
-  </url><url>
-    <loc>https://tiandaochouqin2026.github.io/posts/</loc>
-    <lastmod>2026-11-23T09:43:14+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://tiandaochouqin2026.github.io/posts/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/"
+                href="https://tiandaochouqin2026.github.io/en/tags/windows/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/posts/17-vscode-continue-local-copilot/</loc>
@@ -112,7 +167,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/17-vscode-continue-local-copilot/"
+                href="https://tiandaochouqin2026.github.io/en/posts/17-vscode-continue-local-copilot/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/16-ollama-home-ai-server/</loc>
@@ -128,7 +183,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/16-ollama-home-ai-server/"
+                href="https://tiandaochouqin2026.github.io/en/posts/16-ollama-home-ai-server/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/</loc>
@@ -144,7 +199,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/14-ollama-custom-modelfile/"
+                href="https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/posts/13-openwebui-vs-openclaw/</loc>
@@ -157,7 +212,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/13-openwebui-vs-openclaw/"
+                href="https://tiandaochouqin2026.github.io/en/posts/13-openwebui-vs-openclaw/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/13-openwebui-vs-openclaw/</loc>
@@ -173,7 +228,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/12-12gb-gpu-models-list/"
+                href="https://tiandaochouqin2026.github.io/en/posts/12-12gb-gpu-models-list/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/12-12gb-gpu-models-list/</loc>
@@ -192,7 +247,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/11-local-rag-knowledge-base/"
+                href="https://tiandaochouqin2026.github.io/en/posts/11-local-rag-knowledge-base/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/10-openclaw-automation-cron/</loc>
@@ -208,7 +263,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/10-openclaw-automation-cron/"
+                href="https://tiandaochouqin2026.github.io/en/posts/10-openclaw-automation-cron/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/09-local-vs-cloud-llm/</loc>
@@ -224,7 +279,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/09-local-vs-cloud-llm/"
+                href="https://tiandaochouqin2026.github.io/en/posts/09-local-vs-cloud-llm/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/posts/08-quantization-formats/</loc>
@@ -237,7 +292,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/08-quantization-formats/"
+                href="https://tiandaochouqin2026.github.io/en/posts/08-quantization-formats/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/08-quantization-formats/</loc>
@@ -256,7 +311,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/07-openclaw-telegram-channel/"
+                href="https://tiandaochouqin2026.github.io/en/posts/07-openclaw-telegram-channel/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/posts/06-qwen7b-vs-14b-comparison/</loc>
@@ -269,7 +324,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/06-qwen7b-vs-14b-comparison/"
+                href="https://tiandaochouqin2026.github.io/en/posts/06-qwen7b-vs-14b-comparison/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/06-qwen7b-vs-14b-comparison/</loc>
@@ -285,7 +340,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/15-ai-memory-storage-outlook/"
+                href="https://tiandaochouqin2026.github.io/en/posts/15-ai-memory-storage-outlook/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/ai-hardware/</loc>
@@ -298,7 +353,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/ai-hardware/"
+                href="https://tiandaochouqin2026.github.io/en/tags/ai-hardware/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/ai%E7%A1%AC%E4%BB%B6/</loc>
@@ -314,7 +369,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/outlook/"
+                href="https://tiandaochouqin2026.github.io/en/tags/outlook/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/ram/</loc>
@@ -327,7 +382,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/ram/"
+                href="https://tiandaochouqin2026.github.io/en/tags/ram/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/storage/</loc>
@@ -340,24 +395,11 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/storage/"
+                href="https://tiandaochouqin2026.github.io/en/tags/storage/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/15-ai-memory-storage-outlook/</loc>
     <lastmod>2026-09-22T11:30:00+08:00</lastmod>
-  </url><url>
-    <loc>https://tiandaochouqin2026.github.io/tags/vram/</loc>
-    <lastmod>2026-09-22T11:30:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://tiandaochouqin2026.github.io/tags/vram/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/vram/"
-                />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/%E5%AD%98%E5%82%A8/</loc>
     <lastmod>2026-09-22T11:30:00+08:00</lastmod>
@@ -381,7 +423,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/local-network/"
+                href="https://tiandaochouqin2026.github.io/en/tags/local-network/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/network/</loc>
@@ -394,20 +436,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/network/"
-                />
-  </url><url>
-    <loc>https://tiandaochouqin2026.github.io/categories/troubleshooting/</loc>
-    <lastmod>2026-09-21T13:00:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://tiandaochouqin2026.github.io/categories/troubleshooting/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://tiandaochouqin2026.github.io/categories/troubleshooting/"
+                href="https://tiandaochouqin2026.github.io/en/tags/network/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/04-ollama-windows-pitfalls/</loc>
@@ -423,11 +452,8 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/04-ollama-windows-pitfalls/"
+                href="https://tiandaochouqin2026.github.io/en/posts/04-ollama-windows-pitfalls/"
                 />
-  </url><url>
-    <loc>https://tiandaochouqin2026.github.io/categories/%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95/</loc>
-    <lastmod>2026-09-21T13:00:00+08:00</lastmod>
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/%E5%B1%80%E5%9F%9F%E7%BD%91/</loc>
     <lastmod>2026-09-21T13:00:00+08:00</lastmod>
@@ -437,19 +463,6 @@
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/05-ollama-windows-autostart/</loc>
     <lastmod>2026-09-21T12:57:23+08:00</lastmod>
-  </url><url>
-    <loc>https://tiandaochouqin2026.github.io/categories/deployment/</loc>
-    <lastmod>2026-09-21T12:57:23+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://tiandaochouqin2026.github.io/categories/deployment/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://tiandaochouqin2026.github.io/categories/deployment/"
-                />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/posts/05-ollama-windows-autostart/</loc>
     <lastmod>2026-09-21T12:57:23+08:00</lastmod>
@@ -461,11 +474,8 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/05-ollama-windows-autostart/"
+                href="https://tiandaochouqin2026.github.io/en/posts/05-ollama-windows-autostart/"
                 />
-  </url><url>
-    <loc>https://tiandaochouqin2026.github.io/categories/%E6%95%99%E7%A8%8B/</loc>
-    <lastmod>2026-09-21T12:57:23+08:00</lastmod>
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/posts/03-12gb-vram-14b-realworld/</loc>
     <lastmod>2026-09-21T12:00:00+08:00</lastmod>
@@ -477,7 +487,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/03-12gb-vram-14b-realworld/"
+                href="https://tiandaochouqin2026.github.io/en/posts/03-12gb-vram-14b-realworld/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/4070s/</loc>
@@ -490,20 +500,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/4070s/"
-                />
-  </url><url>
-    <loc>https://tiandaochouqin2026.github.io/categories/benchmarks/</loc>
-    <lastmod>2026-09-21T12:00:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://tiandaochouqin2026.github.io/categories/benchmarks/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://tiandaochouqin2026.github.io/categories/benchmarks/"
+                href="https://tiandaochouqin2026.github.io/en/tags/4070s/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/quantization/</loc>
@@ -516,7 +513,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/quantization/"
+                href="https://tiandaochouqin2026.github.io/en/tags/quantization/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/qwen2.5/</loc>
@@ -529,16 +526,10 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/qwen2.5/"
+                href="https://tiandaochouqin2026.github.io/en/tags/qwen2.5/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/03-12gb-vram-14b-realworld/</loc>
-    <lastmod>2026-09-21T12:00:00+08:00</lastmod>
-  </url><url>
-    <loc>https://tiandaochouqin2026.github.io/tags/%E9%87%8F%E5%8C%96/</loc>
-    <lastmod>2026-09-21T12:00:00+08:00</lastmod>
-  </url><url>
-    <loc>https://tiandaochouqin2026.github.io/categories/%E5%AE%9E%E6%B5%8B/</loc>
     <lastmod>2026-09-21T12:00:00+08:00</lastmod>
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/ai-%E5%8A%A9%E6%89%8B/</loc>
@@ -554,7 +545,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/ai-assistant/"
+                href="https://tiandaochouqin2026.github.io/en/tags/ai-assistant/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/posts/02-openclaw-local-ai-agent/</loc>
@@ -570,7 +561,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/openclaw/"
+                href="https://tiandaochouqin2026.github.io/en/tags/openclaw/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/posts/02-openclaw-local-ai-agent/</loc>
@@ -583,7 +574,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/02-openclaw-local-ai-agent/"
+                href="https://tiandaochouqin2026.github.io/en/posts/02-openclaw-local-ai-agent/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/self-hosted/</loc>
@@ -596,7 +587,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/tags/self-hosted/"
+                href="https://tiandaochouqin2026.github.io/en/tags/self-hosted/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/tags/%E8%87%AA%E6%89%98%E7%AE%A1/</loc>
@@ -615,7 +606,7 @@
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://tiandaochouqin2026.github.io/posts/01-qwen25-14b-on-4070s/"
+                href="https://tiandaochouqin2026.github.io/en/posts/01-qwen25-14b-on-4070s/"
                 />
   </url><url>
     <loc>https://tiandaochouqin2026.github.io/en/archives/</loc>

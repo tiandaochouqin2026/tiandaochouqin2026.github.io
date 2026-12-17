@@ -6,8 +6,22 @@
     <description>Recent content in 量化 on 本地 AI 实验室</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Sep 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:58:26 +0800</lastBuildDate>
     <atom:link href="https://tiandaochouqin2026.github.io/tags/%E9%87%8F%E5%8C%96/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>KV Cache Quantization: Longer Context on 12GB of VRAM</title>
+      <link>https://tiandaochouqin2026.github.io/en/posts/18-kv-cache-quantization-12gb/</link>
+      <pubDate>Thu, 17 Dec 2026 10:58:26 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/en/posts/18-kv-cache-quantization-12gb/</guid>
+      <description>Why the KV cache eats VRAM, how q8_0/q4_0 KV quantization works in Ollama, and the trade-offs on a 12GB GPU.</description>
+    </item>
+    <item>
+      <title>KV Cache 量化：用 12GB 显存撑起更长的上下文</title>
+      <link>https://tiandaochouqin2026.github.io/posts/18-kv-cache-quantization-12gb/</link>
+      <pubDate>Thu, 17 Dec 2026 10:57:12 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/posts/18-kv-cache-quantization-12gb/</guid>
+      <description>讲清楚 KV Cache 为什么吃显存、q8_0/q4_0 量化怎么开，以及 12GB 显卡上的取舍。</description>
+    </item>
     <item>
       <title>12GB 显存跑 14B 模型：Q4 量化、上下文窗口、CPU/GPU 混合的实测</title>
       <link>https://tiandaochouqin2026.github.io/posts/03-12gb-vram-14b-realworld/</link>

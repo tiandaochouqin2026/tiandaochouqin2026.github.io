@@ -6,19 +6,40 @@
     <description>Recent content in Tags on 本地 AI 实验室</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 20 Nov 2026 03:58:24 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:58:26 +0800</lastBuildDate>
     <atom:link href="https://tiandaochouqin2026.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Ollama</title>
       <link>https://tiandaochouqin2026.github.io/tags/ollama/</link>
-      <pubDate>Fri, 20 Nov 2026 03:58:24 +0800</pubDate>
+      <pubDate>Thu, 17 Dec 2026 10:58:26 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/tags/ollama/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VRAM</title>
+      <link>https://tiandaochouqin2026.github.io/tags/vram/</link>
+      <pubDate>Thu, 17 Dec 2026 10:58:26 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/tags/vram/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>量化</title>
+      <link>https://tiandaochouqin2026.github.io/tags/%E9%87%8F%E5%8C%96/</link>
+      <pubDate>Thu, 17 Dec 2026 10:58:26 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/tags/%E9%87%8F%E5%8C%96/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>上下文</title>
+      <link>https://tiandaochouqin2026.github.io/tags/%E4%B8%8A%E4%B8%8B%E6%96%87/</link>
+      <pubDate>Thu, 17 Dec 2026 10:58:26 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/tags/%E4%B8%8A%E4%B8%8B%E6%96%87/</guid>
       <description></description>
     </item>
     <item>
       <title>Windows</title>
       <link>https://tiandaochouqin2026.github.io/tags/windows/</link>
-      <pubDate>Fri, 20 Nov 2026 03:58:24 +0800</pubDate>
+      <pubDate>Mon, 23 Nov 2026 09:43:14 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/tags/windows/</guid>
       <description></description>
     </item>
@@ -55,13 +76,6 @@
       <link>https://tiandaochouqin2026.github.io/tags/storage/</link>
       <pubDate>Tue, 22 Sep 2026 11:30:00 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/tags/storage/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Vram</title>
-      <link>https://tiandaochouqin2026.github.io/tags/vram/</link>
-      <pubDate>Tue, 22 Sep 2026 11:30:00 +0800</pubDate>
-      <guid>https://tiandaochouqin2026.github.io/tags/vram/</guid>
       <description></description>
     </item>
     <item>
@@ -139,13 +153,6 @@
       <link>https://tiandaochouqin2026.github.io/tags/qwen2.5/</link>
       <pubDate>Mon, 21 Sep 2026 12:00:00 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/tags/qwen2.5/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>量化</title>
-      <link>https://tiandaochouqin2026.github.io/tags/%E9%87%8F%E5%8C%96/</link>
-      <pubDate>Mon, 21 Sep 2026 12:00:00 +0800</pubDate>
-      <guid>https://tiandaochouqin2026.github.io/tags/%E9%87%8F%E5%8C%96/</guid>
       <description></description>
     </item>
     <item>

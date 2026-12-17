@@ -7,11 +7,11 @@
 <meta name="robots" content="index, follow">
 <title>Search | Local AI Lab</title>
 <meta name="keywords" content="">
-<meta name="description" content="Search - Local AI Lab">
+<meta name="description" content="search">
 <meta name="author" content="Local AI Lab">
 <link rel="canonical" href="https://tiandaochouqin2026.github.io/en/search/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style"><link crossorigin="anonymous" rel="preload" as="fetch" href="../index.json">
-<script defer crossorigin="anonymous" src="/assets/js/search.e229e8d51c221f102254c8cc8c10b254d8f4faf0a0141b78d4827f9d925d6541.js" integrity="sha256-4ino1RwiHxAiVMjMjBCyVNj0&#43;vCgFBt41IJ/nZJdZUE="></script>
+<link crossorigin="anonymous" href="/assets/css/stylesheet.d0db8d96bfa56a1e855ff06ac01a00aea2ca7a2a9a175fa9fbbbdaf6670c71a0.css" integrity="sha256-0NuNlr&#43;lah6FX/BqwBoArqLKeiqaF1&#43;p&#43;7va9mcMcaA=" rel="preload stylesheet" as="style"><link crossorigin="anonymous" rel="preload" as="fetch" href="../index.json">
+<script defer crossorigin="anonymous" src="/assets/js/search.54eb244cbe94e7b2330ff0774faf8dff07201673322ff8ebdb460a3459ba4269.js" integrity="sha256-VOskTL6U57IzD/B3T6&#43;N/wcgFnMyL/jr20YKNFm6Qmk="></script>
 <link rel="icon" href="https://tiandaochouqin2026.github.io/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://tiandaochouqin2026.github.io/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://tiandaochouqin2026.github.io/favicon-32x32.png">
@@ -69,13 +69,13 @@
 </script><meta property="og:url" content="https://tiandaochouqin2026.github.io/en/search/">
   <meta property="og:site_name" content="Local AI Lab">
   <meta property="og:title" content="Search">
-  <meta property="og:description" content="在自己的电脑上跑开源大模型。教程、踩坑记录、个人 AI 自动化实践。 / Run open-source LLMs on your own machine.">
+  <meta property="og:description" content="search">
   <meta property="og:locale" content="en">
   <meta property="og:type" content="article">
 
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Search">
-  <meta name="twitter:description" content="在自己的电脑上跑开源大模型。教程、踩坑记录、个人 AI 自动化实践。 / Run open-source LLMs on your own machine.">
+  <meta name="twitter:description" content="search">
 
 
 <script type="application/ld+json">
@@ -98,7 +98,7 @@
   "@type": "BlogPosting",
   "headline": "Search",
   "name": "Search",
-  "description": "",
+  "description": "search",
   "keywords": [
     
   ],
@@ -130,7 +130,7 @@
     <header class="header">
     <nav class="header-nav">
         <div class="logo">
-            <a href="https://tiandaochouqin2026.github.io/" accesskey="h" title="🏠 Local AI Lab (Alt + H)">🏠 Local AI Lab</a>
+            <a href="https://tiandaochouqin2026.github.io/en/" accesskey="h" title="🏠 Local AI Lab (Alt + H)">🏠 Local AI Lab</a>
             <div class="logo-switches">
                 <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
                     <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
@@ -202,14 +202,14 @@
 </header>
 
 <div id="searchbox" class="searchbox">
-    <input id="searchInput" disabled placeholder="Search..."
+    <input id="searchInput" disabled placeholder="Search posts..."
         aria-label="search" type="search" autocomplete="off" maxlength="64">
     <ul id="searchResults" class="searchResults" aria-label="search results"></ul>
 </div>
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://tiandaochouqin2026.github.io/">Local AI Lab</a></span> · 
+        <span>&copy; 2026 <a href="https://tiandaochouqin2026.github.io/en/">Local AI Lab</a></span> · 
 
     
     
@@ -236,22 +236,34 @@
             menu.scrollLeft = parseInt(scrollPosition, 10);
         }
         
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -263,14 +275,20 @@
 </script>
 <script>
     var toplink = document.getElementById("top-link");
-    window.onscroll = function () {
-        const scrollThreshold = window.innerHeight;
-        if (document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold) {
-            toplink.classList.remove("hidden");
-        } else {
-            toplink.classList.add("hidden");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
