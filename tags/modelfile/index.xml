@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Modelfile on 本地 AI 实验室</title>
+    <link>https://tiandaochouqin2026.github.io/tags/modelfile/</link>
+    <description>Recent content in Modelfile on 本地 AI 实验室</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Fri, 20 Nov 2026 03:58:24 +0800</lastBuildDate>
+    <atom:link href="https://tiandaochouqin2026.github.io/tags/modelfile/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Writing Your Own Modelfile: System Prompt, Stop Tokens and Parameter Tuning</title>
+      <link>https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/</link>
+      <pubDate>Fri, 20 Nov 2026 03:58:24 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/</guid>
+      <description>How to write a real Ollama Modelfile: SYSTEM, PARAMETER, stop tokens and num_ctx, and how to rebuild the model with ollama create.</description>
+    </item>
+    <item>
+      <title>写一个自己的 Modelfile：系统提示词、停止词、参数调优</title>
+      <link>https://tiandaochouqin2026.github.io/posts/14-ollama-custom-modelfile/</link>
+      <pubDate>Fri, 20 Nov 2026 03:58:24 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/posts/14-ollama-custom-modelfile/</guid>
+      <description>手写 Ollama Modelfile：SYSTEM、PARAMETER、停止词与 num_ctx 的正确写法，以及如何用 ollama create 重新构建。</description>
+    </item>
+  </channel>
+</rss>

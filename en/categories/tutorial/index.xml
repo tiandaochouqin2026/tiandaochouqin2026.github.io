@@ -30,11 +30,11 @@
       <description>deploy ollama server to enable family-wide sharing of ai services, accessible via local network.</description>
     </item>
     <item>
-      <title>write-your-own-modelfile-system-prompt-stopwords-parameter-tuning</title>
+      <title>Writing Your Own Modelfile: System Prompt, Stop Tokens and Parameter Tuning</title>
       <link>https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/</link>
       <pubDate>Fri, 20 Nov 2026 03:58:24 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/</guid>
-      <description>optimize local LLM deployment with system prompts, stopwords, and parameter tuning</description>
+      <description>How to write a real Ollama Modelfile: SYSTEM, PARAMETER, stop tokens and num_ctx, and how to rebuild the model with ollama create.</description>
     </item>
     <item>
       <title>open-webui-vs-openclaw-local-model-deployment-methods</title>
@@ -44,11 +44,11 @@
       <description>Comparison and analysis of two local deployment methods of Ollama: Open WebUI and OpenClaw, suitable for Windows environment.</description>
     </item>
     <item>
-      <title>which-open-source-models-can-run-with-12gb-graphics-memory</title>
+      <title>Which Open-Source Models Can Run on 12GB of VRAM? A Tested List</title>
       <link>https://tiandaochouqin2026.github.io/en/posts/12-12gb-gpu-models-list/</link>
       <pubDate>Fri, 20 Nov 2026 03:51:53 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/en/posts/12-12gb-gpu-models-list/</guid>
-      <description>this-article-detailedly-documents-the-open-source-models-that-can-run-under-12gb-graphics-memory-and-their-tested-configurations</description>
+      <description>A practical list of open-source models that fit a 12GB GPU with Ollama: sizes, commands and what to watch out for.</description>
     </item>
     <item>
       <title>set-up-a-rag-knowledge-base-locally-with-qwen2-5</title>

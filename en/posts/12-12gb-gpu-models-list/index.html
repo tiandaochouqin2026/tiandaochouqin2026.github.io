@@ -5,9 +5,9 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
-<title>which-open-source-models-can-run-with-12gb-graphics-memory | Local AI Lab</title>
-<meta name="keywords" content="Ollama, Windows">
-<meta name="description" content="this-article-detailedly-documents-the-open-source-models-that-can-run-under-12gb-graphics-memory-and-their-tested-configurations">
+<title>Which Open-Source Models Can Run on 12GB of VRAM? A Tested List | Local AI Lab</title>
+<meta name="keywords" content="Ollama, VRAM, Windows">
+<meta name="description" content="A practical list of open-source models that fit a 12GB GPU with Ollama: sizes, commands and what to watch out for.">
 <meta name="author" content="Local AI Lab">
 <link rel="canonical" href="https://tiandaochouqin2026.github.io/en/posts/12-12gb-gpu-models-list/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.d0db8d96bfa56a1e855ff06ac01a00aea2ca7a2a9a175fa9fbbbdaf6670c71a0.css" integrity="sha256-0NuNlr&#43;lah6FX/BqwBoArqLKeiqaF1&#43;p&#43;7va9mcMcaA=" rel="preload stylesheet" as="style">
@@ -67,19 +67,20 @@
 
 </script><meta property="og:url" content="https://tiandaochouqin2026.github.io/en/posts/12-12gb-gpu-models-list/">
   <meta property="og:site_name" content="Local AI Lab">
-  <meta property="og:title" content="which-open-source-models-can-run-with-12gb-graphics-memory">
-  <meta property="og:description" content="this-article-detailedly-documents-the-open-source-models-that-can-run-under-12gb-graphics-memory-and-their-tested-configurations">
+  <meta property="og:title" content="Which Open-Source Models Can Run on 12GB of VRAM? A Tested List">
+  <meta property="og:description" content="A practical list of open-source models that fit a 12GB GPU with Ollama: sizes, commands and what to watch out for.">
   <meta property="og:locale" content="en">
   <meta property="og:type" content="article">
     <meta property="article:section" content="posts">
     <meta property="article:published_time" content="2026-11-20T03:51:53+08:00">
     <meta property="article:modified_time" content="2026-11-20T03:51:53+08:00">
     <meta property="article:tag" content="Ollama">
+    <meta property="article:tag" content="Vram">
     <meta property="article:tag" content="Windows">
 
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="which-open-source-models-can-run-with-12gb-graphics-memory">
-  <meta name="twitter:description" content="this-article-detailedly-documents-the-open-source-models-that-can-run-under-12gb-graphics-memory-and-their-tested-configurations">
+  <meta name="twitter:title" content="Which Open-Source Models Can Run on 12GB of VRAM? A Tested List">
+  <meta name="twitter:description" content="A practical list of open-source models that fit a 12GB GPU with Ollama: sizes, commands and what to watch out for.">
 
 
 <script type="application/ld+json">
@@ -96,7 +97,7 @@
     {
       "@type": "ListItem",
       "position":  2 ,
-      "name": "which-open-source-models-can-run-with-12gb-graphics-memory",
+      "name": "Which Open-Source Models Can Run on 12GB of VRAM? A Tested List",
       "item": "https://tiandaochouqin2026.github.io/en/posts/12-12gb-gpu-models-list/"
     }
   ]
@@ -106,14 +107,14 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "which-open-source-models-can-run-with-12gb-graphics-memory",
-  "name": "which-open-source-models-can-run-with-12gb-graphics-memory",
-  "description": "this-article-detailedly-documents-the-open-source-models-that-can-run-under-12gb-graphics-memory-and-their-tested-configurations",
+  "headline": "Which Open-Source Models Can Run on 12GB of VRAM? A Tested List",
+  "name": "Which Open-Source Models Can Run on 12GB of VRAM? A Tested List",
+  "description": "A practical list of open-source models that fit a 12GB GPU with Ollama: sizes, commands and what to watch out for.",
   "keywords": [
-    "Ollama", "Windows"
+    "Ollama", "VRAM", "Windows"
   ],
-  "articleBody": "When deploying large models locally, the amount of graphics memory is often a limiting factor. For devices with 12GB of graphics memory, which open-source models can run smoothly? This article provides a detailed list based on actual testing to help you make the best choices within limited resources.\nBasic Configuration Graphics Memory: 12GB CPU: Intel i7-10700K OS: Windows 11 Supported Models LLaMA Size: 7B\nCommand: ollama run llama-7b\nConfiguration:\nmodel: name: llama-7b max_tokens: 2048 LLaMA 2 Size: 7B\nCommand: ollama run llama2-7b\nConfiguration:\nmodel: name: llama2-7b max_tokens: 2048 Qwen Size: 7B\nCommand: ollama run qwen\nConfiguration:\nmodel: name: qwen max_tokens: 2048 T5 Size: 11B\nCommand: ollama run t5-11b\nConfiguration:\nmodel: name: t5-11b max_tokens: 2048 BLOOM Size: 7.1B\nCommand: ollama run bloom-7b1\nConfiguration:\nmodel: name: bloom-7b1 max_tokens: 2048 Falcon Size: 7B\nCommand: ollama run falcon-7b\nConfiguration:\nmodel: name: falcon-7b max_tokens: 2048 MPT Size: 7B\nCommand: ollama run mpt-7b\nConfiguration:\nmodel: name: mpt-7b max_tokens: 2048 Performance Testing In a 12GB graphics memory environment, the above models can run smoothly, but memory issues may occur in certain scenarios, especially when models approach the memory limit. Specifically:\nLLaMA 7B: Runs smoothly without encountering memory issues. T5 11B: May encounter memory issues in certain scenarios. Qwen 7B: Runs smoothly but it is recommended to configure a lower max_tokens to ensure stable operation. Falcon 7B: Runs smoothly without encountering memory issues. MPT 7B: Runs smoothly without encountering memory issues. Notes The actual performance of models may be affected by hardware configuration and the operating system. Adjusting the max_tokens parameter can optimize memory usage. For models approaching the memory limit, it is recommended to use a lower batch size to avoid memory overflow. Summary This article provides a detailed list of open-source models that can run smoothly under 12GB graphics memory based on actual testing. By making appropriate configuration adjustments, you can maximize the use of existing resources and provide effective references for local deployment of large models.\n",
-  "wordCount" : "321",
+  "articleBody": "Which Open-Source Models Can Run on 12GB VRAM? For developers looking to run large language models on their own computers, VRAM size is a critical limiting factor. This article provides a list of open-source models that can run on 12GB VRAM using Ollama, along with their sizes and some important considerations.\nModel List Below is a list of open-source models that can run on 12GB VRAM using Ollama, all quantized with Q4_K_M.\nModel Name Size (GB) qwen2.5:14b 9.0 deepseek-r1:14b 9.0 phi4:14b 9.1 gemma3:12b 8.1 gemma2:9b 5.4 llama3.1:8b 4.9 qwen2.5:7b 4.7 deepseek-r1:7b 4.7 mistral:7b 4.4 qwen2.5:3b 1.9 Please note that the model names and sizes listed above are provided by Ollama. Actual performance may vary based on hardware performance.\nSize and Considerations VRAM Usage: VRAM usage is a critical factor, especially when running large language models. As shown in the table, different models have varying VRAM requirements. For example, qwen2.5:14b and qwen2.5:3b require 9GB and 1.9GB of VRAM, respectively. This means that in a 12GB VRAM environment, some models may not fully load onto the GPU.\nModel Performance: Model performance depends not only on VRAM size but also on other hardware resources such as CPU and memory. For instance, the qwen2.5:14b model runs at approximately 30 tokens per second on the author’s machine (with a 4096-token context and 100% GPU offload). This performance may be faster or slower depending on the hardware configuration.\nQuantization Strategy: Ollama supports various quantization strategies, with Q4_K_M being the default strategy to effectively reduce model VRAM usage. KV cache quantization can be set via the environment variable OLLAMA_KV_CACHE_TYPE, such as q8_0 or q4_0, which can improve model performance and efficiency to some extent.\nRunning Models To run a model, use the following command:\nollama run \u003cmodel\u003e Replace \u003cmodel\u003e with the model name from the table. For example, to run the qwen2.5:14b model, execute:\nollama run qwen2.5:14b Before running a model, ensure that you have pulled it from the remote repository using:\nollama pull \u003cmodel\u003e Monitoring Model Status During model execution, you can check the status of running models with:\nollama ps This command lists all currently running models and their status information. Use ollama show \u003cmodel\u003e to view detailed information about a specific model, and ollama rm \u003cmodel\u003e to remove a specific model.\nSummary In a 12GB VRAM environment, developers have several open-source models to choose from for experimentation and development. It is crucial to select a model that fits your specific hardware resources and requirements, and to optimize model performance using appropriate techniques such as quantization.\n",
+  "wordCount" : "421",
   "inLanguage": "en",
   "datePublished": "2026-11-20T03:51:53+08:00",
   "dateModified": "2026-11-20T03:51:53+08:00",
@@ -211,10 +212,10 @@
     </svg>
 </nav>
     <h1 class="post-title entry-hint-parent">
-      which-open-source-models-can-run-with-12gb-graphics-memory
+      Which Open-Source Models Can Run on 12GB of VRAM? A Tested List
     </h1>
     <div class="post-description">
-      this-article-detailedly-documents-the-open-source-models-that-can-run-under-12gb-graphics-memory-and-their-tested-configurations
+      A practical list of open-source models that fit a 12GB GPU with Ollama: sizes, commands and what to watch out for.
     </div>
     <div class="post-meta">
 
@@ -227,136 +228,86 @@
 
 </div>
   </header> 
-  <div class="post-content md-content"><p>When deploying large models locally, the amount of graphics memory is often a limiting factor. For devices with 12GB of graphics memory, which open-source models can run smoothly? This article provides a detailed list based on actual testing to help you make the best choices within limited resources.</p>
-<h2 id="basic-configuration">Basic Configuration<a hidden class="anchor" aria-hidden="true" href="#basic-configuration">#</a></h2>
-<ul>
-<li><strong>Graphics Memory</strong>: 12GB</li>
-<li><strong>CPU</strong>: Intel i7-10700K</li>
-<li><strong>OS</strong>: Windows 11</li>
-</ul>
-<h2 id="supported-models">Supported Models<a hidden class="anchor" aria-hidden="true" href="#supported-models">#</a></h2>
-<h3 id="llama">LLaMA<a hidden class="anchor" aria-hidden="true" href="#llama">#</a></h3>
-<ul>
-<li>
-<p><strong>Size</strong>: 7B</p>
-</li>
-<li>
-<p><strong>Command</strong>: <code>ollama run llama-7b</code></p>
-</li>
-<li>
-<p><strong>Configuration</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">model</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">name</span>: <span style="color:#ae81ff">llama-7b</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">max_tokens</span>: <span style="color:#ae81ff">2048</span>
-</span></span></code></pre></div></li>
-</ul>
-<h3 id="llama-2">LLaMA 2<a hidden class="anchor" aria-hidden="true" href="#llama-2">#</a></h3>
-<ul>
-<li>
-<p><strong>Size</strong>: 7B</p>
-</li>
-<li>
-<p><strong>Command</strong>: <code>ollama run llama2-7b</code></p>
-</li>
-<li>
-<p><strong>Configuration</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">model</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">name</span>: <span style="color:#ae81ff">llama2-7b</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">max_tokens</span>: <span style="color:#ae81ff">2048</span>
-</span></span></code></pre></div></li>
-</ul>
-<h3 id="qwen">Qwen<a hidden class="anchor" aria-hidden="true" href="#qwen">#</a></h3>
-<ul>
-<li>
-<p><strong>Size</strong>: 7B</p>
-</li>
-<li>
-<p><strong>Command</strong>: <code>ollama run qwen</code></p>
-</li>
-<li>
-<p><strong>Configuration</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">model</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">name</span>: <span style="color:#ae81ff">qwen</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">max_tokens</span>: <span style="color:#ae81ff">2048</span>
-</span></span></code></pre></div></li>
-</ul>
-<h3 id="t5">T5<a hidden class="anchor" aria-hidden="true" href="#t5">#</a></h3>
-<ul>
-<li>
-<p><strong>Size</strong>: 11B</p>
-</li>
-<li>
-<p><strong>Command</strong>: <code>ollama run t5-11b</code></p>
-</li>
-<li>
-<p><strong>Configuration</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">model</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">name</span>: <span style="color:#ae81ff">t5-11b</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">max_tokens</span>: <span style="color:#ae81ff">2048</span>
-</span></span></code></pre></div></li>
-</ul>
-<h3 id="bloom">BLOOM<a hidden class="anchor" aria-hidden="true" href="#bloom">#</a></h3>
+  <div class="post-content md-content"><h2 id="which-open-source-models-can-run-on-12gb-vram">Which Open-Source Models Can Run on 12GB VRAM?<a hidden class="anchor" aria-hidden="true" href="#which-open-source-models-can-run-on-12gb-vram">#</a></h2>
+<p>For developers looking to run large language models on their own computers, VRAM size is a critical limiting factor. This article provides a list of open-source models that can run on 12GB VRAM using Ollama, along with their sizes and some important considerations.</p>
+<h2 id="model-list">Model List<a hidden class="anchor" aria-hidden="true" href="#model-list">#</a></h2>
+<p>Below is a list of open-source models that can run on 12GB VRAM using Ollama, all quantized with Q4_K_M.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Model Name</th>
+					<th>Size (GB)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>qwen2.5:14b</td>
+					<td>9.0</td>
+			</tr>
+			<tr>
+					<td>deepseek-r1:14b</td>
+					<td>9.0</td>
+			</tr>
+			<tr>
+					<td>phi4:14b</td>
+					<td>9.1</td>
+			</tr>
+			<tr>
+					<td>gemma3:12b</td>
+					<td>8.1</td>
+			</tr>
+			<tr>
+					<td>gemma2:9b</td>
+					<td>5.4</td>
+			</tr>
+			<tr>
+					<td>llama3.1:8b</td>
+					<td>4.9</td>
+			</tr>
+			<tr>
+					<td>qwen2.5:7b</td>
+					<td>4.7</td>
+			</tr>
+			<tr>
+					<td>deepseek-r1:7b</td>
+					<td>4.7</td>
+			</tr>
+			<tr>
+					<td>mistral:7b</td>
+					<td>4.4</td>
+			</tr>
+			<tr>
+					<td>qwen2.5:3b</td>
+					<td>1.9</td>
+			</tr>
+	</tbody>
+</table>
+<p>Please note that the model names and sizes listed above are provided by Ollama. Actual performance may vary based on hardware performance.</p>
+<h2 id="size-and-considerations">Size and Considerations<a hidden class="anchor" aria-hidden="true" href="#size-and-considerations">#</a></h2>
 <ul>
 <li>
-<p><strong>Size</strong>: 7.1B</p>
+<p><strong>VRAM Usage</strong>: VRAM usage is a critical factor, especially when running large language models. As shown in the table, different models have varying VRAM requirements. For example, qwen2.5:14b and qwen2.5:3b require 9GB and 1.9GB of VRAM, respectively. This means that in a 12GB VRAM environment, some models may not fully load onto the GPU.</p>
 </li>
 <li>
-<p><strong>Command</strong>: <code>ollama run bloom-7b1</code></p>
+<p><strong>Model Performance</strong>: Model performance depends not only on VRAM size but also on other hardware resources such as CPU and memory. For instance, the qwen2.5:14b model runs at approximately 30 tokens per second on the author&rsquo;s machine (with a 4096-token context and 100% GPU offload). This performance may be faster or slower depending on the hardware configuration.</p>
 </li>
 <li>
-<p><strong>Configuration</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">model</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">name</span>: <span style="color:#ae81ff">bloom-7b1</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">max_tokens</span>: <span style="color:#ae81ff">2048</span>
-</span></span></code></pre></div></li>
+<p><strong>Quantization Strategy</strong>: Ollama supports various quantization strategies, with Q4_K_M being the default strategy to effectively reduce model VRAM usage. KV cache quantization can be set via the environment variable <code>OLLAMA_KV_CACHE_TYPE</code>, such as <code>q8_0</code> or <code>q4_0</code>, which can improve model performance and efficiency to some extent.</p>
+</li>
 </ul>
-<h3 id="falcon">Falcon<a hidden class="anchor" aria-hidden="true" href="#falcon">#</a></h3>
-<ul>
-<li>
-<p><strong>Size</strong>: 7B</p>
-</li>
-<li>
-<p><strong>Command</strong>: <code>ollama run falcon-7b</code></p>
-</li>
-<li>
-<p><strong>Configuration</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">model</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">name</span>: <span style="color:#ae81ff">falcon-7b</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">max_tokens</span>: <span style="color:#ae81ff">2048</span>
-</span></span></code></pre></div></li>
-</ul>
-<h3 id="mpt">MPT<a hidden class="anchor" aria-hidden="true" href="#mpt">#</a></h3>
-<ul>
-<li>
-<p><strong>Size</strong>: 7B</p>
-</li>
-<li>
-<p><strong>Command</strong>: <code>ollama run mpt-7b</code></p>
-</li>
-<li>
-<p><strong>Configuration</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">model</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">name</span>: <span style="color:#ae81ff">mpt-7b</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">max_tokens</span>: <span style="color:#ae81ff">2048</span>
-</span></span></code></pre></div></li>
-</ul>
-<h2 id="performance-testing">Performance Testing<a hidden class="anchor" aria-hidden="true" href="#performance-testing">#</a></h2>
-<p>In a 12GB graphics memory environment, the above models can run smoothly, but memory issues may occur in certain scenarios, especially when models approach the memory limit. Specifically:</p>
-<ul>
-<li><strong>LLaMA 7B</strong>: Runs smoothly without encountering memory issues.</li>
-<li><strong>T5 11B</strong>: May encounter memory issues in certain scenarios.</li>
-<li><strong>Qwen 7B</strong>: Runs smoothly but it is recommended to configure a lower <code>max_tokens</code> to ensure stable operation.</li>
-<li><strong>Falcon 7B</strong>: Runs smoothly without encountering memory issues.</li>
-<li><strong>MPT 7B</strong>: Runs smoothly without encountering memory issues.</li>
-</ul>
-<h2 id="notes">Notes<a hidden class="anchor" aria-hidden="true" href="#notes">#</a></h2>
-<ul>
-<li>The actual performance of models may be affected by hardware configuration and the operating system.</li>
-<li>Adjusting the <code>max_tokens</code> parameter can optimize memory usage.</li>
-<li>For models approaching the memory limit, it is recommended to use a lower batch size to avoid memory overflow.</li>
-</ul>
+<h2 id="running-models">Running Models<a hidden class="anchor" aria-hidden="true" href="#running-models">#</a></h2>
+<p>To run a model, use the following command:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>ollama run &lt;model&gt;
+</span></span></code></pre></div><p>Replace <code>&lt;model&gt;</code> with the model name from the table. For example, to run the qwen2.5:14b model, execute:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>ollama run qwen2.<span style="color:#ae81ff">5</span><span style="color:#960050;background-color:#1e0010">:</span>14b
+</span></span></code></pre></div><p>Before running a model, ensure that you have pulled it from the remote repository using:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>ollama pull &lt;model&gt;
+</span></span></code></pre></div><h2 id="monitoring-model-status">Monitoring Model Status<a hidden class="anchor" aria-hidden="true" href="#monitoring-model-status">#</a></h2>
+<p>During model execution, you can check the status of running models with:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>ollama ps
+</span></span></code></pre></div><p>This command lists all currently running models and their status information. Use <code>ollama show &lt;model&gt;</code> to view detailed information about a specific model, and <code>ollama rm &lt;model&gt;</code> to remove a specific model.</p>
 <h2 id="summary">Summary<a hidden class="anchor" aria-hidden="true" href="#summary">#</a></h2>
-<p>This article provides a detailed list of open-source models that can run smoothly under 12GB graphics memory based on actual testing. By making appropriate configuration adjustments, you can maximize the use of existing resources and provide effective references for local deployment of large models.</p>
+<p>In a 12GB VRAM environment, developers have several open-source models to choose from for experimentation and development. It is crucial to select a model that fits your specific hardware resources and requirements, and to optimize model performance using appropriate techniques such as quantization.</p>
 
 
   </div>
@@ -364,6 +315,7 @@
   <footer class="post-footer">
     <ul class="post-tags">
       <li><a href="https://tiandaochouqin2026.github.io/en/tags/ollama/">Ollama</a></li>
+      <li><a href="https://tiandaochouqin2026.github.io/en/tags/vram/">Vram</a></li>
       <li><a href="https://tiandaochouqin2026.github.io/en/tags/windows/">Windows</a></li>
     </ul>
 <nav class="paginav">

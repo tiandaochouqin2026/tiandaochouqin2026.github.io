@@ -6,8 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
 <title>写一个自己的 Modelfile：系统提示词、停止词、参数调优 | 本地 AI 实验室</title>
-<meta name="keywords" content="Ollama, Windows">
-<meta name="description" content="通过系统提示词、停止词和参数调优，优化本地LLM部署">
+<meta name="keywords" content="Ollama, Modelfile, Windows">
+<meta name="description" content="手写 Ollama Modelfile：SYSTEM、PARAMETER、停止词与 num_ctx 的正确写法，以及如何用 ollama create 重新构建。">
 <meta name="author" content="Local AI Lab">
 <link rel="canonical" href="https://tiandaochouqin2026.github.io/posts/14-ollama-custom-modelfile/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.d0db8d96bfa56a1e855ff06ac01a00aea2ca7a2a9a175fa9fbbbdaf6670c71a0.css" integrity="sha256-0NuNlr&#43;lah6FX/BqwBoArqLKeiqaF1&#43;p&#43;7va9mcMcaA=" rel="preload stylesheet" as="style">
@@ -68,18 +68,19 @@
 </script><meta property="og:url" content="https://tiandaochouqin2026.github.io/posts/14-ollama-custom-modelfile/">
   <meta property="og:site_name" content="本地 AI 实验室">
   <meta property="og:title" content="写一个自己的 Modelfile：系统提示词、停止词、参数调优">
-  <meta property="og:description" content="通过系统提示词、停止词和参数调优，优化本地LLM部署">
+  <meta property="og:description" content="手写 Ollama Modelfile：SYSTEM、PARAMETER、停止词与 num_ctx 的正确写法，以及如何用 ollama create 重新构建。">
   <meta property="og:locale" content="zh_cn">
   <meta property="og:type" content="article">
     <meta property="article:section" content="posts">
     <meta property="article:published_time" content="2026-11-20T03:58:24+08:00">
     <meta property="article:modified_time" content="2026-11-20T03:58:24+08:00">
     <meta property="article:tag" content="Ollama">
+    <meta property="article:tag" content="Modelfile">
     <meta property="article:tag" content="Windows">
 
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="写一个自己的 Modelfile：系统提示词、停止词、参数调优">
-  <meta name="twitter:description" content="通过系统提示词、停止词和参数调优，优化本地LLM部署">
+  <meta name="twitter:description" content="手写 Ollama Modelfile：SYSTEM、PARAMETER、停止词与 num_ctx 的正确写法，以及如何用 ollama create 重新构建。">
 
 
 <script type="application/ld+json">
@@ -108,12 +109,12 @@
   "@type": "BlogPosting",
   "headline": "写一个自己的 Modelfile：系统提示词、停止词、参数调优",
   "name": "写一个自己的 Modelfile：系统提示词、停止词、参数调优",
-  "description": "通过系统提示词、停止词和参数调优，优化本地LLM部署",
+  "description": "手写 Ollama Modelfile：SYSTEM、PARAMETER、停止词与 num_ctx 的正确写法，以及如何用 ollama create 重新构建。",
   "keywords": [
-    "Ollama", "Windows"
+    "Ollama", "Modelfile", "Windows"
   ],
-  "articleBody": "在本地部署大型语言模型（LLM）时，Modelfile是配置模型行为的核心文件。它允许你定制模型的提示词、停止词以及调整参数，从而达到最佳性能。本文将详细介绍如何编写和优化自己的Modelfile。\nModelfile的基本结构 一个标准的Modelfile文件通常包含以下部分：\n系统提示词：定义模型的启动提示。 停止词：定义模型输出的结束条件。 参数调优：调整模型的运行参数。 示例的Modelfile结构如下：\nsystem: \"请以助手的身份回答问题。\" stop: [\"\\n\"] params: max_tokens: 2048 temperature: 0.7 top_p: 0.9 系统提示词的编写 系统提示词用于设定模型的初始上下文。它定义了模型的行为和输出方式。例如，你可以要求模型以特定的语气或风格回答问题。\n示例：\nsystem: \"请以助手的身份回答问题，使用简洁明了的语言。\" 命令行示例：\nollama run --system \"请以助手的身份回答问题，使用简洁明了的语言。\" model-name 停止词的应用 停止词用于定义模型输出的结束条件。当模型输出中包含指定的停止词时，输出将停止。这对于控制输出长度和格式非常有用。\n示例：\nstop: [\"\\n\"] 命令行示例：\nollama run --stop \"\\n\" model-name 参数调优 参数调优是提高模型性能的关键步骤。通过调整max_tokens、temperature、top_p等参数，可以定制模型的输出行为。\nmax_tokens：定义模型输出的最大长度。 temperature：影响模型输出的随机性，值越低，输出越确定。 top_p：控制输出的多样性，值越接近1，输出越多样。 示例：\nparams: max_tokens: 1024 temperature: 0.5 top_p: 0.8 命令行示例：\nollama run --params \"max_tokens=1024,temperature=0.5,top_p=0.8\" model-name 总结 通过编写和优化Modelfile，可以显著提升本地部署LLM的性能和用户体验。通过系统提示词、停止词和参数调优，你可以灵活定制模型的行为，满足不同的应用场景需求。希望本文对你有所帮助，祝你在本地部署LLM的旅程上一帆风顺！\n",
-  "wordCount" : "741",
+  "articleBody": "手写 Ollama Modelfile：构建自定义模型 为了在 Windows 系统上运行大型语言模型，你需要创建一个自定义的 Modelfile 文件。这个文件是纯文本格式，用于定义模型的行为，包括系统提示词（SYSTEM）、参数（PARAMETER）和停止词（stop）。本文将详细指导你如何编写这样一个 Modelfile 文件，并使用 ollama create 命令来构建自定义模型。\n准备工作 在开始之前，请确保已经安装了 Ollama，模型（例如 qwen2.5:14b）已经拉取到本地，并且你熟悉使用 PowerShell 或命令行工具。你需要一个文本编辑器来创建和编辑 Modelfile 文件。\n定义 Modelfile 文件 Modelfile 文件的格式非常简单，使用大写字母的关键词来定义不同的部分。以下是一个完整的 Modelfile 文件示例：\nFROM qwen2.5:14b SYSTEM \"你是一个简洁的助手。请用用户语言回答问题。\" PARAMETER num_ctx 8192 PARAMETER temperature 0.7 PARAMETER top_p 0.9 PARAMETER stop \"###\" 关键词说明 FROM: 指定基础模型。例如 qwen2.5:14b。 SYSTEM: 设置系统提示词，定义模型的角色和行为。 PARAMETER: 定义模型的运行参数，如上下文长度、温度、采样概率等。 TEMPLATE: 用于定义模型的模板文件，此处不使用。 ADAPTER: 用于模型微调，此处不使用。 LICENSE: 定义模型的许可证信息，此处不使用。 MESSAGE: 用于显示模型的信息，此处不使用。 构建和运行自定义模型 创建 Modelfile 文件后，使用以下命令来构建和运行自定义模型：\nollama create mymodel -f Modelfile ollama run mymodel 查看现有模型的 Modelfile 如果你想要查看某个已安装模型的 Modelfile 文件内容，可以使用以下命令：\nollama show --modelfile qwen2.5:14b 调整上下文长度 上下文长度（num_ctx）对模型的性能有很大影响。可以通过修改 Modelfile 文件中的 PARAMETER num_ctx 参数来调整：\nPARAMETER num_ctx 4096 添加停止词 停止词（stop）用于定义模型在生成文本时应停止的字符串。例如，如果你希望模型在遇到特定字符串时停止生成，可以在 Modelfile 中添加如下行：\nPARAMETER stop \"###\" 参数优化 除了上下文长度和停止词外，还可以通过调整其他参数来优化模型的行为，例如温度（temperature）和采样概率（top_p）：\nPARAMETER temperature 0.5 PARAMETER top_p 0.8 重命名和删除自定义模型 如果你需要重命名或删除自定义模型，可以使用以下命令：\nollama rm mymodel 如果你想要列出所有可用的模型，可以使用：\nollama list 总结 通过本文的介绍，你已经学会了如何创建和使用自定义的 Modelfile 文件来运行大型语言模型。这包括设置系统提示词、参数优化和添加停止词。请根据自己的需求和模型特性来调整这些设置，以获得最佳的模型性能。\n",
+  "wordCount" : "911",
   "inLanguage": "zh-cn",
   "datePublished": "2026-11-20T03:58:24+08:00",
   "dateModified": "2026-11-20T03:58:24+08:00",
@@ -214,7 +215,7 @@
       写一个自己的 Modelfile：系统提示词、停止词、参数调优
     </h1>
     <div class="post-description">
-      通过系统提示词、停止词和参数调优，优化本地LLM部署
+      手写 Ollama Modelfile：SYSTEM、PARAMETER、停止词与 num_ctx 的正确写法，以及如何用 ollama create 重新构建。
     </div>
     <div class="post-meta">
 
@@ -227,49 +228,52 @@
 
 </div>
   </header> 
-  <div class="post-content md-content"><p>在本地部署大型语言模型（LLM）时，Modelfile是配置模型行为的核心文件。它允许你定制模型的提示词、停止词以及调整参数，从而达到最佳性能。本文将详细介绍如何编写和优化自己的Modelfile。</p>
-<h2 id="modelfile的基本结构">Modelfile的基本结构<a hidden class="anchor" aria-hidden="true" href="#modelfile的基本结构">#</a></h2>
-<p>一个标准的Modelfile文件通常包含以下部分：</p>
+  <div class="post-content md-content"><h2 id="手写-ollama-modelfile构建自定义模型">手写 Ollama Modelfile：构建自定义模型<a hidden class="anchor" aria-hidden="true" href="#手写-ollama-modelfile构建自定义模型">#</a></h2>
+<p>为了在 Windows 系统上运行大型语言模型，你需要创建一个自定义的 Modelfile 文件。这个文件是纯文本格式，用于定义模型的行为，包括系统提示词（SYSTEM）、参数（PARAMETER）和停止词（stop）。本文将详细指导你如何编写这样一个 Modelfile 文件，并使用 <code>ollama create</code> 命令来构建自定义模型。</p>
+<h3 id="准备工作">准备工作<a hidden class="anchor" aria-hidden="true" href="#准备工作">#</a></h3>
+<p>在开始之前，请确保已经安装了 Ollama，模型（例如 qwen2.5:14b）已经拉取到本地，并且你熟悉使用 PowerShell 或命令行工具。你需要一个文本编辑器来创建和编辑 Modelfile 文件。</p>
+<h3 id="定义-modelfile-文件">定义 Modelfile 文件<a hidden class="anchor" aria-hidden="true" href="#定义-modelfile-文件">#</a></h3>
+<p>Modelfile 文件的格式非常简单，使用大写字母的关键词来定义不同的部分。以下是一个完整的 Modelfile 文件示例：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>FROM qwen2.5:14b
+</span></span><span style="display:flex;"><span>SYSTEM &#34;你是一个简洁的助手。请用用户语言回答问题。&#34;
+</span></span><span style="display:flex;"><span>PARAMETER num_ctx 8192
+</span></span><span style="display:flex;"><span>PARAMETER temperature 0.7
+</span></span><span style="display:flex;"><span>PARAMETER top_p 0.9
+</span></span><span style="display:flex;"><span>PARAMETER stop &#34;###&#34;
+</span></span></code></pre></div><h4 id="关键词说明">关键词说明<a hidden class="anchor" aria-hidden="true" href="#关键词说明">#</a></h4>
 <ul>
-<li><strong>系统提示词</strong>：定义模型的启动提示。</li>
-<li><strong>停止词</strong>：定义模型输出的结束条件。</li>
-<li><strong>参数调优</strong>：调整模型的运行参数。</li>
+<li><strong>FROM</strong>: 指定基础模型。例如 <code>qwen2.5:14b</code>。</li>
+<li><strong>SYSTEM</strong>: 设置系统提示词，定义模型的角色和行为。</li>
+<li><strong>PARAMETER</strong>: 定义模型的运行参数，如上下文长度、温度、采样概率等。</li>
+<li><strong>TEMPLATE</strong>: 用于定义模型的模板文件，此处不使用。</li>
+<li><strong>ADAPTER</strong>: 用于模型微调，此处不使用。</li>
+<li><strong>LICENSE</strong>: 定义模型的许可证信息，此处不使用。</li>
+<li><strong>MESSAGE</strong>: 用于显示模型的信息，此处不使用。</li>
 </ul>
-<p>示例的Modelfile结构如下：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">system</span>: <span style="color:#e6db74">&#34;请以助手的身份回答问题。&#34;</span>
-</span></span><span style="display:flex;"><span><span style="color:#f92672">stop</span>: [<span style="color:#e6db74">&#34;\n&#34;</span>]
-</span></span><span style="display:flex;"><span><span style="color:#f92672">params</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">max_tokens</span>: <span style="color:#ae81ff">2048</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">temperature</span>: <span style="color:#ae81ff">0.7</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">top_p</span>: <span style="color:#ae81ff">0.9</span>
-</span></span></code></pre></div><h2 id="系统提示词的编写">系统提示词的编写<a hidden class="anchor" aria-hidden="true" href="#系统提示词的编写">#</a></h2>
-<p>系统提示词用于设定模型的初始上下文。它定义了模型的行为和输出方式。例如，你可以要求模型以特定的语气或风格回答问题。</p>
-<p><strong>示例</strong>：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">system</span>: <span style="color:#e6db74">&#34;请以助手的身份回答问题，使用简洁明了的语言。&#34;</span>
-</span></span></code></pre></div><p><strong>命令行示例</strong>：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>ollama run --system <span style="color:#e6db74">&#34;请以助手的身份回答问题，使用简洁明了的语言。&#34;</span> model-name
-</span></span></code></pre></div><h2 id="停止词的应用">停止词的应用<a hidden class="anchor" aria-hidden="true" href="#停止词的应用">#</a></h2>
-<p>停止词用于定义模型输出的结束条件。当模型输出中包含指定的停止词时，输出将停止。这对于控制输出长度和格式非常有用。</p>
-<p><strong>示例</strong>：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">stop</span>: [<span style="color:#e6db74">&#34;\n&#34;</span>]
-</span></span></code></pre></div><p><strong>命令行示例</strong>：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>ollama run --stop <span style="color:#e6db74">&#34;\n&#34;</span> model-name
-</span></span></code></pre></div><h2 id="参数调优">参数调优<a hidden class="anchor" aria-hidden="true" href="#参数调优">#</a></h2>
-<p>参数调优是提高模型性能的关键步骤。通过调整<code>max_tokens</code>、<code>temperature</code>、<code>top_p</code>等参数，可以定制模型的输出行为。</p>
-<ul>
-<li><strong>max_tokens</strong>：定义模型输出的最大长度。</li>
-<li><strong>temperature</strong>：影响模型输出的随机性，值越低，输出越确定。</li>
-<li><strong>top_p</strong>：控制输出的多样性，值越接近1，输出越多样。</li>
-</ul>
-<p><strong>示例</strong>：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">params</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">max_tokens</span>: <span style="color:#ae81ff">1024</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">temperature</span>: <span style="color:#ae81ff">0.5</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">top_p</span>: <span style="color:#ae81ff">0.8</span>
-</span></span></code></pre></div><p><strong>命令行示例</strong>：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>ollama run --params <span style="color:#e6db74">&#34;max_tokens=1024,temperature=0.5,top_p=0.8&#34;</span> model-name
-</span></span></code></pre></div><h2 id="总结">总结<a hidden class="anchor" aria-hidden="true" href="#总结">#</a></h2>
-<p>通过编写和优化Modelfile，可以显著提升本地部署LLM的性能和用户体验。通过系统提示词、停止词和参数调优，你可以灵活定制模型的行为，满足不同的应用场景需求。希望本文对你有所帮助，祝你在本地部署LLM的旅程上一帆风顺！</p>
+<h3 id="构建和运行自定义模型">构建和运行自定义模型<a hidden class="anchor" aria-hidden="true" href="#构建和运行自定义模型">#</a></h3>
+<p>创建 Modelfile 文件后，使用以下命令来构建和运行自定义模型：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>ollama create mymodel -f Modelfile
+</span></span><span style="display:flex;"><span>ollama run mymodel
+</span></span></code></pre></div><h3 id="查看现有模型的-modelfile">查看现有模型的 Modelfile<a hidden class="anchor" aria-hidden="true" href="#查看现有模型的-modelfile">#</a></h3>
+<p>如果你想要查看某个已安装模型的 Modelfile 文件内容，可以使用以下命令：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>ollama show --modelfile qwen2.5:14b
+</span></span></code></pre></div><h3 id="调整上下文长度">调整上下文长度<a hidden class="anchor" aria-hidden="true" href="#调整上下文长度">#</a></h3>
+<p>上下文长度（num_ctx）对模型的性能有很大影响。可以通过修改 Modelfile 文件中的 <code>PARAMETER num_ctx</code> 参数来调整：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>PARAMETER num_ctx 4096
+</span></span></code></pre></div><h3 id="添加停止词">添加停止词<a hidden class="anchor" aria-hidden="true" href="#添加停止词">#</a></h3>
+<p>停止词（stop）用于定义模型在生成文本时应停止的字符串。例如，如果你希望模型在遇到特定字符串时停止生成，可以在 Modelfile 中添加如下行：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>PARAMETER stop &#34;###&#34;
+</span></span></code></pre></div><h3 id="参数优化">参数优化<a hidden class="anchor" aria-hidden="true" href="#参数优化">#</a></h3>
+<p>除了上下文长度和停止词外，还可以通过调整其他参数来优化模型的行为，例如温度（temperature）和采样概率（top_p）：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>PARAMETER temperature 0.5
+</span></span><span style="display:flex;"><span>PARAMETER top_p 0.8
+</span></span></code></pre></div><h3 id="重命名和删除自定义模型">重命名和删除自定义模型<a hidden class="anchor" aria-hidden="true" href="#重命名和删除自定义模型">#</a></h3>
+<p>如果你需要重命名或删除自定义模型，可以使用以下命令：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>ollama rm mymodel
+</span></span></code></pre></div><p>如果你想要列出所有可用的模型，可以使用：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>ollama list
+</span></span></code></pre></div><h3 id="总结">总结<a hidden class="anchor" aria-hidden="true" href="#总结">#</a></h3>
+<p>通过本文的介绍，你已经学会了如何创建和使用自定义的 Modelfile 文件来运行大型语言模型。这包括设置系统提示词、参数优化和添加停止词。请根据自己的需求和模型特性来调整这些设置，以获得最佳的模型性能。</p>
 
 
   </div>
@@ -277,6 +281,7 @@
   <footer class="post-footer">
     <ul class="post-tags">
       <li><a href="https://tiandaochouqin2026.github.io/tags/ollama/">Ollama</a></li>
+      <li><a href="https://tiandaochouqin2026.github.io/tags/modelfile/">Modelfile</a></li>
       <li><a href="https://tiandaochouqin2026.github.io/tags/windows/">Windows</a></li>
     </ul>
 <nav class="paginav">

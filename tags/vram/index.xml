@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>VRAM on 本地 AI 实验室</title>
+    <title>Vram on 本地 AI 实验室</title>
     <link>https://tiandaochouqin2026.github.io/tags/vram/</link>
-    <description>Recent content in VRAM on 本地 AI 实验室</description>
+    <description>Recent content in Vram on 本地 AI 实验室</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
     <lastBuildDate>Thu, 17 Dec 2026 10:58:26 +0800</lastBuildDate>
@@ -21,6 +21,20 @@
       <pubDate>Thu, 17 Dec 2026 10:57:12 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/posts/18-kv-cache-quantization-12gb/</guid>
       <description>讲清楚 KV Cache 为什么吃显存、q8_0/q4_0 量化怎么开，以及 12GB 显卡上的取舍。</description>
+    </item>
+    <item>
+      <title>12GB 显存能跑哪些开源模型？一份实测清单</title>
+      <link>https://tiandaochouqin2026.github.io/posts/12-12gb-gpu-models-list/</link>
+      <pubDate>Fri, 20 Nov 2026 03:51:53 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/posts/12-12gb-gpu-models-list/</guid>
+      <description>12GB 显存用 Ollama 能跑哪些开源模型：模型清单、体积与注意事项。</description>
+    </item>
+    <item>
+      <title>Which Open-Source Models Can Run on 12GB of VRAM? A Tested List</title>
+      <link>https://tiandaochouqin2026.github.io/en/posts/12-12gb-gpu-models-list/</link>
+      <pubDate>Fri, 20 Nov 2026 03:51:53 +0800</pubDate>
+      <guid>https://tiandaochouqin2026.github.io/en/posts/12-12gb-gpu-models-list/</guid>
+      <description>A practical list of open-source models that fit a 12GB GPU with Ollama: sizes, commands and what to watch out for.</description>
     </item>
     <item>
       <title>The Coming War on Memory and Storage: How Much VRAM, RAM, and Disk Will You Need in the Next Two Years?</title>

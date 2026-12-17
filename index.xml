@@ -51,18 +51,18 @@
       <description>部署 Ollama 服务器，实现全家共享AI服务，支持局域网访问。</description>
     </item>
     <item>
-      <title>write-your-own-modelfile-system-prompt-stopwords-parameter-tuning</title>
+      <title>Writing Your Own Modelfile: System Prompt, Stop Tokens and Parameter Tuning</title>
       <link>https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/</link>
       <pubDate>Fri, 20 Nov 2026 03:58:24 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/</guid>
-      <description>optimize local LLM deployment with system prompts, stopwords, and parameter tuning</description>
+      <description>How to write a real Ollama Modelfile: SYSTEM, PARAMETER, stop tokens and num_ctx, and how to rebuild the model with ollama create.</description>
     </item>
     <item>
       <title>写一个自己的 Modelfile：系统提示词、停止词、参数调优</title>
       <link>https://tiandaochouqin2026.github.io/posts/14-ollama-custom-modelfile/</link>
       <pubDate>Fri, 20 Nov 2026 03:58:24 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/posts/14-ollama-custom-modelfile/</guid>
-      <description>通过系统提示词、停止词和参数调优，优化本地LLM部署</description>
+      <description>手写 Ollama Modelfile：SYSTEM、PARAMETER、停止词与 num_ctx 的正确写法，以及如何用 ollama create 重新构建。</description>
     </item>
     <item>
       <title>Open WebUI vs OpenClaw：本地模型的两种打开方式</title>
@@ -83,14 +83,14 @@
       <link>https://tiandaochouqin2026.github.io/posts/12-12gb-gpu-models-list/</link>
       <pubDate>Fri, 20 Nov 2026 03:51:53 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/posts/12-12gb-gpu-models-list/</guid>
-      <description>本文详细记录了12GB显存环境下可以运行的开源模型及实测配置</description>
+      <description>12GB 显存用 Ollama 能跑哪些开源模型：模型清单、体积与注意事项。</description>
     </item>
     <item>
-      <title>which-open-source-models-can-run-with-12gb-graphics-memory</title>
+      <title>Which Open-Source Models Can Run on 12GB of VRAM? A Tested List</title>
       <link>https://tiandaochouqin2026.github.io/en/posts/12-12gb-gpu-models-list/</link>
       <pubDate>Fri, 20 Nov 2026 03:51:53 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/en/posts/12-12gb-gpu-models-list/</guid>
-      <description>this-article-detailedly-documents-the-open-source-models-that-can-run-under-12gb-graphics-memory-and-their-tested-configurations</description>
+      <description>A practical list of open-source models that fit a 12GB GPU with Ollama: sizes, commands and what to watch out for.</description>
     </item>
     <item>
       <title>set-up-a-rag-knowledge-base-locally-with-qwen2-5</title>

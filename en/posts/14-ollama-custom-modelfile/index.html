@@ -5,9 +5,9 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
-<title>write-your-own-modelfile-system-prompt-stopwords-parameter-tuning | Local AI Lab</title>
-<meta name="keywords" content="Ollama, Windows">
-<meta name="description" content="optimize local LLM deployment with system prompts, stopwords, and parameter tuning">
+<title>Writing Your Own Modelfile: System Prompt, Stop Tokens and Parameter Tuning | Local AI Lab</title>
+<meta name="keywords" content="Ollama, Modelfile, Windows">
+<meta name="description" content="How to write a real Ollama Modelfile: SYSTEM, PARAMETER, stop tokens and num_ctx, and how to rebuild the model with ollama create.">
 <meta name="author" content="Local AI Lab">
 <link rel="canonical" href="https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.d0db8d96bfa56a1e855ff06ac01a00aea2ca7a2a9a175fa9fbbbdaf6670c71a0.css" integrity="sha256-0NuNlr&#43;lah6FX/BqwBoArqLKeiqaF1&#43;p&#43;7va9mcMcaA=" rel="preload stylesheet" as="style">
@@ -67,19 +67,20 @@
 
 </script><meta property="og:url" content="https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/">
   <meta property="og:site_name" content="Local AI Lab">
-  <meta property="og:title" content="write-your-own-modelfile-system-prompt-stopwords-parameter-tuning">
-  <meta property="og:description" content="optimize local LLM deployment with system prompts, stopwords, and parameter tuning">
+  <meta property="og:title" content="Writing Your Own Modelfile: System Prompt, Stop Tokens and Parameter Tuning">
+  <meta property="og:description" content="How to write a real Ollama Modelfile: SYSTEM, PARAMETER, stop tokens and num_ctx, and how to rebuild the model with ollama create.">
   <meta property="og:locale" content="en">
   <meta property="og:type" content="article">
     <meta property="article:section" content="posts">
     <meta property="article:published_time" content="2026-11-20T03:58:24+08:00">
     <meta property="article:modified_time" content="2026-11-20T03:58:24+08:00">
     <meta property="article:tag" content="Ollama">
+    <meta property="article:tag" content="Modelfile">
     <meta property="article:tag" content="Windows">
 
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="write-your-own-modelfile-system-prompt-stopwords-parameter-tuning">
-  <meta name="twitter:description" content="optimize local LLM deployment with system prompts, stopwords, and parameter tuning">
+  <meta name="twitter:title" content="Writing Your Own Modelfile: System Prompt, Stop Tokens and Parameter Tuning">
+  <meta name="twitter:description" content="How to write a real Ollama Modelfile: SYSTEM, PARAMETER, stop tokens and num_ctx, and how to rebuild the model with ollama create.">
 
 
 <script type="application/ld+json">
@@ -96,7 +97,7 @@
     {
       "@type": "ListItem",
       "position":  2 ,
-      "name": "write-your-own-modelfile-system-prompt-stopwords-parameter-tuning",
+      "name": "Writing Your Own Modelfile: System Prompt, Stop Tokens and Parameter Tuning",
       "item": "https://tiandaochouqin2026.github.io/en/posts/14-ollama-custom-modelfile/"
     }
   ]
@@ -106,14 +107,14 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "write-your-own-modelfile-system-prompt-stopwords-parameter-tuning",
-  "name": "write-your-own-modelfile-system-prompt-stopwords-parameter-tuning",
-  "description": "optimize local LLM deployment with system prompts, stopwords, and parameter tuning",
+  "headline": "Writing Your Own Modelfile: System Prompt, Stop Tokens and Parameter Tuning",
+  "name": "Writing Your Own Modelfile: System Prompt, Stop Tokens and Parameter Tuning",
+  "description": "How to write a real Ollama Modelfile: SYSTEM, PARAMETER, stop tokens and num_ctx, and how to rebuild the model with ollama create.",
   "keywords": [
-    "Ollama", "Windows"
+    "Ollama", "Modelfile", "Windows"
   ],
-  "articleBody": "When deploying large language models (LLMs) locally, the Modelfile is the core configuration file that dictates the model’s behavior. It allows you to customize the model’s prompts, stopwords, and adjust parameters to achieve optimal performance. This article will provide a detailed guide on how to write and optimize your own Modelfile.\nBasic Structure of a Modelfile A standard Modelfile typically includes the following components:\nSystem Prompt: Defines the model’s startup prompt. Stopwords: Defines the conditions under which the model’s output will stop. Parameter Tuning: Adjusts the model’s runtime parameters. A sample Modelfile structure looks like this:\nsystem: \"Please respond as an assistant.\" stop: [\"\\n\"] params: max_tokens: 2048 temperature: 0.7 top_p: 0.9 Writing System Prompts System prompts are used to set the initial context for the model. They define the model’s behavior and output style. For example, you can specify that the model should respond in a particular tone or style.\nExample:\nsystem: \"Please respond as an assistant using clear and concise language.\" Command Line Example:\nollama run --system \"Please respond as an assistant using clear and concise language.\" model-name Applying Stopwords Stopwords are used to define the conditions under which the model’s output will stop. When the model’s output contains the specified stopwords, the output will cease. This is very useful for controlling the length and format of the output.\nExample:\nstop: [\"\\n\"] Command Line Example:\nollama run --stop \"\\n\" model-name Parameter Tuning Parameter tuning is a key step in improving model performance. By adjusting parameters such as max_tokens, temperature, and top_p, you can customize the model’s output behavior.\nmax_tokens: Defines the maximum length of the model’s output. temperature: Affects the randomness of the model’s output; the lower the value, the more deterministic the output. top_p: Controls the diversity of the output; the closer the value is to 1, the more diverse the output. Example:\nparams: max_tokens: 1024 temperature: 0.5 top_p: 0.8 Command Line Example:\nollama run --params \"max_tokens=1024,temperature=0.5,top_p=0.8\" model-name Conclusion By writing and optimizing your Modelfile, you can significantly enhance the performance and user experience of your locally deployed LLM. Through system prompts, stopwords, and parameter tuning, you can flexibly customize the model’s behavior to meet different application needs. I hope this article is helpful to you, and wish you smooth sailing on your journey of deploying LLMs locally!\n",
-  "wordCount" : "380",
+  "articleBody": "Handwriting Ollama Modelfile: Building Custom Models To run large language models on a Windows system, you need to create a custom Modelfile. This file is in plain text format and defines the model’s behavior, including system prompts (SYSTEM), parameters (PARAMETER), and stop sequences (stop). This article will guide you through writing a Modelfile and using the ollama create command to build a custom model.\nGetting Started Before you begin, ensure that Ollama is installed, the model (e.g., qwen2.5:14b) is pulled to your local machine, and you are familiar with PowerShell or command-line tools. You will need a text editor to create and edit the Modelfile.\nDefining the Modelfile The Modelfile format is straightforward, using uppercase keywords to define different sections. Here is a complete example of a Modelfile:\nFROM qwen2.5:14b SYSTEM \"You are a concise assistant. Answer in the user's language.\" PARAMETER num_ctx 8192 PARAMETER temperature 0.7 PARAMETER top_p 0.9 PARAMETER stop \"###\" Keyword Descriptions FROM: Specifies the base model, e.g., qwen2.5:14b. SYSTEM: Sets the system prompt, defining the model’s role and behavior. PARAMETER: Defines model parameters such as context length, temperature, and sampling probability. TEMPLATE: Used to define model templates, not used here. ADAPTER: Used for model fine-tuning, not used here. LICENSE: Defines the model’s license information, not used here. MESSAGE: Used to display model information, not used here. Building and Running Custom Models After creating the Modelfile, use the following commands to build and run the custom model:\nollama create mymodel -f Modelfile ollama run mymodel Viewing Existing Model’s Modelfile To view the Modelfile content of an installed model, use the following command:\nollama show --modelfile qwen2.5:14b Adjusting Context Length The context length (num_ctx) significantly impacts model performance. You can adjust it in the Modelfile:\nPARAMETER num_ctx 4096 Adding Stop Sequences Stop sequences define strings that the model should stop generating upon encountering. For example, to make the model stop at a specific string, add the following line to the Modelfile:\nPARAMETER stop \"###\" Parameter Optimization In addition to context length and stop sequences, you can optimize model behavior by adjusting other parameters such as temperature and sampling probability:\nPARAMETER temperature 0.5 PARAMETER top_p 0.8 Renaming and Deleting Custom Models To rename or delete a custom model, use the following commands:\nollama rm mymodel To list all available models, use:\nollama list Summary Through this article, you have learned how to create and use a custom Modelfile to run large language models. This includes setting system prompts, parameter optimization, and adding stop sequences. Adjust these settings according to your needs and model characteristics to achieve optimal performance.\n",
+  "wordCount" : "429",
   "inLanguage": "en",
   "datePublished": "2026-11-20T03:58:24+08:00",
   "dateModified": "2026-11-20T03:58:24+08:00",
@@ -211,14 +212,14 @@
     </svg>
 </nav>
     <h1 class="post-title entry-hint-parent">
-      write-your-own-modelfile-system-prompt-stopwords-parameter-tuning
+      Writing Your Own Modelfile: System Prompt, Stop Tokens and Parameter Tuning
     </h1>
     <div class="post-description">
-      optimize local LLM deployment with system prompts, stopwords, and parameter tuning
+      How to write a real Ollama Modelfile: SYSTEM, PARAMETER, stop tokens and num_ctx, and how to rebuild the model with ollama create.
     </div>
     <div class="post-meta">
 
-<span title='2026-11-20T03:58:24+08:00'>November 20, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span>&nbsp;|&nbsp;<span>Translations:</span>
+<span title='2026-11-20T03:58:24+08:00'>November 20, 2026</span>&nbsp;·&nbsp;<span>3 min</span>&nbsp;·&nbsp;<span>Local AI Lab</span>&nbsp;|&nbsp;<span>Translations:</span>
     <ul class="i18n_list">
         <li>
             <a href="https://tiandaochouqin2026.github.io/posts/14-ollama-custom-modelfile/">Zh-Cn</a>
@@ -227,49 +228,52 @@
 
 </div>
   </header> 
-  <div class="post-content md-content"><p>When deploying large language models (LLMs) locally, the Modelfile is the core configuration file that dictates the model’s behavior. It allows you to customize the model’s prompts, stopwords, and adjust parameters to achieve optimal performance. This article will provide a detailed guide on how to write and optimize your own Modelfile.</p>
-<h2 id="basic-structure-of-a-modelfile">Basic Structure of a Modelfile<a hidden class="anchor" aria-hidden="true" href="#basic-structure-of-a-modelfile">#</a></h2>
-<p>A standard Modelfile typically includes the following components:</p>
+  <div class="post-content md-content"><h2 id="handwriting-ollama-modelfile-building-custom-models">Handwriting Ollama Modelfile: Building Custom Models<a hidden class="anchor" aria-hidden="true" href="#handwriting-ollama-modelfile-building-custom-models">#</a></h2>
+<p>To run large language models on a Windows system, you need to create a custom Modelfile. This file is in plain text format and defines the model&rsquo;s behavior, including system prompts (SYSTEM), parameters (PARAMETER), and stop sequences (stop). This article will guide you through writing a Modelfile and using the <code>ollama create</code> command to build a custom model.</p>
+<h3 id="getting-started">Getting Started<a hidden class="anchor" aria-hidden="true" href="#getting-started">#</a></h3>
+<p>Before you begin, ensure that Ollama is installed, the model (e.g., qwen2.5:14b) is pulled to your local machine, and you are familiar with PowerShell or command-line tools. You will need a text editor to create and edit the Modelfile.</p>
+<h3 id="defining-the-modelfile">Defining the Modelfile<a hidden class="anchor" aria-hidden="true" href="#defining-the-modelfile">#</a></h3>
+<p>The Modelfile format is straightforward, using uppercase keywords to define different sections. Here is a complete example of a Modelfile:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>FROM qwen2.5:14b
+</span></span><span style="display:flex;"><span>SYSTEM &#34;You are a concise assistant. Answer in the user&#39;s language.&#34;
+</span></span><span style="display:flex;"><span>PARAMETER num_ctx 8192
+</span></span><span style="display:flex;"><span>PARAMETER temperature 0.7
+</span></span><span style="display:flex;"><span>PARAMETER top_p 0.9
+</span></span><span style="display:flex;"><span>PARAMETER stop &#34;###&#34;
+</span></span></code></pre></div><h4 id="keyword-descriptions">Keyword Descriptions<a hidden class="anchor" aria-hidden="true" href="#keyword-descriptions">#</a></h4>
 <ul>
-<li><strong>System Prompt</strong>: Defines the model’s startup prompt.</li>
-<li><strong>Stopwords</strong>: Defines the conditions under which the model’s output will stop.</li>
-<li><strong>Parameter Tuning</strong>: Adjusts the model’s runtime parameters.</li>
+<li><strong>FROM</strong>: Specifies the base model, e.g., <code>qwen2.5:14b</code>.</li>
+<li><strong>SYSTEM</strong>: Sets the system prompt, defining the model&rsquo;s role and behavior.</li>
+<li><strong>PARAMETER</strong>: Defines model parameters such as context length, temperature, and sampling probability.</li>
+<li><strong>TEMPLATE</strong>: Used to define model templates, not used here.</li>
+<li><strong>ADAPTER</strong>: Used for model fine-tuning, not used here.</li>
+<li><strong>LICENSE</strong>: Defines the model&rsquo;s license information, not used here.</li>
+<li><strong>MESSAGE</strong>: Used to display model information, not used here.</li>
 </ul>
-<p>A sample Modelfile structure looks like this:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">system</span>: <span style="color:#e6db74">&#34;Please respond as an assistant.&#34;</span>
-</span></span><span style="display:flex;"><span><span style="color:#f92672">stop</span>: [<span style="color:#e6db74">&#34;\n&#34;</span>]
-</span></span><span style="display:flex;"><span><span style="color:#f92672">params</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">max_tokens</span>: <span style="color:#ae81ff">2048</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">temperature</span>: <span style="color:#ae81ff">0.7</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">top_p</span>: <span style="color:#ae81ff">0.9</span>
-</span></span></code></pre></div><h2 id="writing-system-prompts">Writing System Prompts<a hidden class="anchor" aria-hidden="true" href="#writing-system-prompts">#</a></h2>
-<p>System prompts are used to set the initial context for the model. They define the model’s behavior and output style. For example, you can specify that the model should respond in a particular tone or style.</p>
-<p><strong>Example</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">system</span>: <span style="color:#e6db74">&#34;Please respond as an assistant using clear and concise language.&#34;</span>
-</span></span></code></pre></div><p><strong>Command Line Example</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>ollama run --system <span style="color:#e6db74">&#34;Please respond as an assistant using clear and concise language.&#34;</span> model-name
-</span></span></code></pre></div><h2 id="applying-stopwords">Applying Stopwords<a hidden class="anchor" aria-hidden="true" href="#applying-stopwords">#</a></h2>
-<p>Stopwords are used to define the conditions under which the model’s output will stop. When the model’s output contains the specified stopwords, the output will cease. This is very useful for controlling the length and format of the output.</p>
-<p><strong>Example</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">stop</span>: [<span style="color:#e6db74">&#34;\n&#34;</span>]
-</span></span></code></pre></div><p><strong>Command Line Example</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>ollama run --stop <span style="color:#e6db74">&#34;\n&#34;</span> model-name
-</span></span></code></pre></div><h2 id="parameter-tuning">Parameter Tuning<a hidden class="anchor" aria-hidden="true" href="#parameter-tuning">#</a></h2>
-<p>Parameter tuning is a key step in improving model performance. By adjusting parameters such as <code>max_tokens</code>, <code>temperature</code>, and <code>top_p</code>, you can customize the model’s output behavior.</p>
-<ul>
-<li><strong>max_tokens</strong>: Defines the maximum length of the model’s output.</li>
-<li><strong>temperature</strong>: Affects the randomness of the model’s output; the lower the value, the more deterministic the output.</li>
-<li><strong>top_p</strong>: Controls the diversity of the output; the closer the value is to 1, the more diverse the output.</li>
-</ul>
-<p><strong>Example</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">params</span>:
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">max_tokens</span>: <span style="color:#ae81ff">1024</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">temperature</span>: <span style="color:#ae81ff">0.5</span>
-</span></span><span style="display:flex;"><span>  <span style="color:#f92672">top_p</span>: <span style="color:#ae81ff">0.8</span>
-</span></span></code></pre></div><p><strong>Command Line Example</strong>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>ollama run --params <span style="color:#e6db74">&#34;max_tokens=1024,temperature=0.5,top_p=0.8&#34;</span> model-name
-</span></span></code></pre></div><h2 id="conclusion">Conclusion<a hidden class="anchor" aria-hidden="true" href="#conclusion">#</a></h2>
-<p>By writing and optimizing your Modelfile, you can significantly enhance the performance and user experience of your locally deployed LLM. Through system prompts, stopwords, and parameter tuning, you can flexibly customize the model’s behavior to meet different application needs. I hope this article is helpful to you, and wish you smooth sailing on your journey of deploying LLMs locally!</p>
+<h3 id="building-and-running-custom-models">Building and Running Custom Models<a hidden class="anchor" aria-hidden="true" href="#building-and-running-custom-models">#</a></h3>
+<p>After creating the Modelfile, use the following commands to build and run the custom model:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>ollama create mymodel -f Modelfile
+</span></span><span style="display:flex;"><span>ollama run mymodel
+</span></span></code></pre></div><h3 id="viewing-existing-models-modelfile">Viewing Existing Model&rsquo;s Modelfile<a hidden class="anchor" aria-hidden="true" href="#viewing-existing-models-modelfile">#</a></h3>
+<p>To view the Modelfile content of an installed model, use the following command:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>ollama show --modelfile qwen2.5:14b
+</span></span></code></pre></div><h3 id="adjusting-context-length">Adjusting Context Length<a hidden class="anchor" aria-hidden="true" href="#adjusting-context-length">#</a></h3>
+<p>The context length (num_ctx) significantly impacts model performance. You can adjust it in the Modelfile:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>PARAMETER num_ctx 4096
+</span></span></code></pre></div><h3 id="adding-stop-sequences">Adding Stop Sequences<a hidden class="anchor" aria-hidden="true" href="#adding-stop-sequences">#</a></h3>
+<p>Stop sequences define strings that the model should stop generating upon encountering. For example, to make the model stop at a specific string, add the following line to the Modelfile:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>PARAMETER stop &#34;###&#34;
+</span></span></code></pre></div><h3 id="parameter-optimization">Parameter Optimization<a hidden class="anchor" aria-hidden="true" href="#parameter-optimization">#</a></h3>
+<p>In addition to context length and stop sequences, you can optimize model behavior by adjusting other parameters such as temperature and sampling probability:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>PARAMETER temperature 0.5
+</span></span><span style="display:flex;"><span>PARAMETER top_p 0.8
+</span></span></code></pre></div><h3 id="renaming-and-deleting-custom-models">Renaming and Deleting Custom Models<a hidden class="anchor" aria-hidden="true" href="#renaming-and-deleting-custom-models">#</a></h3>
+<p>To rename or delete a custom model, use the following commands:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>ollama rm mymodel
+</span></span></code></pre></div><p>To list all available models, use:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-plaintext" data-lang="plaintext"><span style="display:flex;"><span>ollama list
+</span></span></code></pre></div><h3 id="summary">Summary<a hidden class="anchor" aria-hidden="true" href="#summary">#</a></h3>
+<p>Through this article, you have learned how to create and use a custom Modelfile to run large language models. This includes setting system prompts, parameter optimization, and adding stop sequences. Adjust these settings according to your needs and model characteristics to achieve optimal performance.</p>
 
 
   </div>
@@ -277,6 +281,7 @@
   <footer class="post-footer">
     <ul class="post-tags">
       <li><a href="https://tiandaochouqin2026.github.io/en/tags/ollama/">Ollama</a></li>
+      <li><a href="https://tiandaochouqin2026.github.io/en/tags/modelfile/">Modelfile</a></li>
       <li><a href="https://tiandaochouqin2026.github.io/en/tags/windows/">Windows</a></li>
     </ul>
 <nav class="paginav">

@@ -34,7 +34,7 @@
       <link>https://tiandaochouqin2026.github.io/posts/14-ollama-custom-modelfile/</link>
       <pubDate>Fri, 20 Nov 2026 03:58:24 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/posts/14-ollama-custom-modelfile/</guid>
-      <description>通过系统提示词、停止词和参数调优，优化本地LLM部署</description>
+      <description>手写 Ollama Modelfile：SYSTEM、PARAMETER、停止词与 num_ctx 的正确写法，以及如何用 ollama create 重新构建。</description>
     </item>
     <item>
       <title>Open WebUI vs OpenClaw：本地模型的两种打开方式</title>
@@ -48,7 +48,7 @@
       <link>https://tiandaochouqin2026.github.io/posts/12-12gb-gpu-models-list/</link>
       <pubDate>Fri, 20 Nov 2026 03:51:53 +0800</pubDate>
       <guid>https://tiandaochouqin2026.github.io/posts/12-12gb-gpu-models-list/</guid>
-      <description>本文详细记录了12GB显存环境下可以运行的开源模型及实测配置</description>
+      <description>12GB 显存用 Ollama 能跑哪些开源模型：模型清单、体积与注意事项。</description>
     </item>
     <item>
       <title>在本地搭一个 RAG 知识库：把 PDF 和笔记交给 qwen2.5</title>
